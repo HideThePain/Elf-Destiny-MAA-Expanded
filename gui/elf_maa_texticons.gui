@@ -318,9 +318,9 @@ texticon = {
 }
 
 texticon = {
-    icon = serelion_swordsmasters_icon
+    icon = serelion_swordmasters_icon
     iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/serelion_swordsmasters.dds"
+        texture = "gfx/interface/icons/regimenttypes/serelion_swordmasters.dds"
         size = { 25 25 }
         offset = { 0 6 }
         fontsize = 16
