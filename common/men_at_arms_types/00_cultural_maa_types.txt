@@ -1,4 +1,4 @@
-﻿# standard costs
+# standard costs
 @maa_buy_cost = 150
 @maa_low_maintenance_cost = 1.0
 @maa_high_maintenance_cost = 5.0
@@ -28,6 +28,7 @@ huscarl = {
     pursuit = 0
     screen = 24
 
+    control_value = 6
     terrain_bonus = {
         taiga = { damage = 8 }
         forest = { damage = 8 }
@@ -77,6 +78,7 @@ landsknecht = {
     pursuit = 0
     screen = 0
 
+    control_value = 4
     terrain_bonus = {
         mountains = { damage = 5 toughness = 12 }
         desert_mountains = { damage = 5 toughness = 12 }
@@ -111,6 +113,7 @@ longbowmen = {
     pursuit = 0
     screen = 0
 
+    control_value = 2
     terrain_bonus = {
         hills = { damage = 12 toughness = 4 }
     }
@@ -152,6 +155,7 @@ goedendag = {
     pursuit = 0
     screen = 16
 
+    control_value = 2
     counters = {
         heavy_infantry = 1
         heavy_cavalry = 1
@@ -175,6 +179,7 @@ gendarme = {
     pursuit = 20
     screen = 10
 
+    control_value = 8
     terrain_bonus = {
         plains = { damage = 30 }
         drylands = { damage = 30 }
@@ -212,6 +217,7 @@ chasseur = {
     pursuit = 40
     screen = 15
 
+    control_value = 4
     terrain_bonus = {
         plains = { damage = 10 }
         drylands = { damage = 10 }
@@ -262,6 +268,7 @@ picchieri = {
     pursuit = 0
     screen = 0
 
+    control_value = 4
     terrain_bonus = {
         mountains = { toughness = 12 }
         desert_mountains = { toughness = 12 }
@@ -293,6 +300,7 @@ praetorian = {
     pursuit = 0
     screen = 20
 
+    control_value = 8
     counters = {
         pikemen = 1
         peasant_militia = 2
@@ -316,6 +324,7 @@ caballero = {
     pursuit = 30
     screen = 50
 
+    control_value = 4
     terrain_bonus = {
         hills = { damage = 15 toughness = 10 }
         plains = { damage = 10 }
@@ -351,6 +360,7 @@ monaspa = {
     pursuit = 25
     screen = 10
 
+    control_value = 8
     terrain_bonus = {
         hills = { damage = 20 pursuit = 10 }
         mountains = { damage = 20 pursuit = 10 }
@@ -400,6 +410,7 @@ cataphract = {
     pursuit = 10
     screen = 0
 
+    control_value = 10
     terrain_bonus = {
         plains = { damage = 30 toughness = 5 }
         drylands = { damage = 30 }
@@ -451,6 +462,7 @@ hobelar = {
     pursuit = 50
     screen = 30
 
+    control_value = 4
     terrain_bonus = {
         forest = { damage = 15 }
         hills = { damage = 10 }
@@ -485,6 +497,7 @@ schiltron = {
     pursuit = 0
     screen = 0
 
+    control_value = 4
     terrain_bonus = {
         mountains = { toughness = 12 }
         desert_mountains = { toughness = 12 }
@@ -515,6 +528,7 @@ metsanvartija = {
     pursuit = 10
     screen = 10
 
+    control_value = 2
     terrain_bonus = {
         forest = { damage = 10 toughness = 4 }
         taiga = { damage = 10 toughness = 4 }
@@ -561,6 +575,7 @@ horse_archers = {
     pursuit = 40
     screen = 30
 
+    control_value = 4
     terrain_bonus = {
         steppe = { damage = 45 }
         plains = { damage = 20 }
@@ -619,6 +634,7 @@ ayyar = {
     pursuit = 12
     screen = 0
 
+    control_value = 4
     counters = {
         pikemen = 1
         peasant_militia = 2
@@ -639,8 +655,6 @@ ayyar = {
         }
     }
 
-
-
     buy_cost = { gold = ayyar_recruitment_cost }
     low_maintenance_cost = { gold = ayyar_low_maint_cost }
     high_maintenance_cost = { gold = ayyar_high_maint_cost }
@@ -659,6 +673,7 @@ mubarizun = {
     pursuit = 0
     screen = 0
 
+    control_value = 4
     counters = {
         pikemen = 1
         peasant_militia = 2
@@ -698,6 +713,7 @@ mulaththamun = { #Murabit Cavalry
     pursuit = 30
     screen = 40
 
+    control_value = 4
     terrain_bonus = {
         drylands = { damage = 10 toughness = 5 screen = 10 pursuit = 5 }
         desert = { damage = 10 toughness = 5 screen = 20 pursuit = 10 }
@@ -749,6 +765,7 @@ archers_of_the_nile = { #Nile Archers
     pursuit = 10
     screen = 10
 
+    control_value = 2
     terrain_bonus = {
         floodplains = { damage = 15 toughness = 15 pursuit = 10 screen = 10 }
         oasis = { damage = 15 pursuit = 5 screen = 5 }
@@ -792,6 +809,7 @@ paiks = { #Indian Footmen - carrying bows but also swords and spears.
     pursuit = 10
     screen = 10
 
+    control_value = 2
     terrain_bonus = {
         jungle = { damage = 15 toughness = 15 pursuit = 10 screen = 10 }
         forest = { damage = 15 pursuit = 5 screen = 5 }
@@ -821,6 +839,7 @@ druzhina = {
     pursuit = 0
     screen = 30
 
+    control_value = 6
     counters = {
         pikemen = 1
         peasant_militia = 2
@@ -859,6 +878,7 @@ hussar = {
     pursuit = 60
     screen = 20
 
+    control_value = 4
     terrain_bonus = {
         plains = { damage = 15 }
         drylands = { damage = 15 }
@@ -908,6 +928,7 @@ horn_warrior = {
     pursuit = 0
     screen = 20
 
+    control_value = 2
     terrain_bonus = {
         mountains = { damage = 10 toughness = 10 }
         desert_mountains = { damage = 10 toughness = 10 }
@@ -950,6 +971,7 @@ bush_hunter = {
     pursuit = 5
     screen = 0
 
+    control_value = 2
     terrain_bonus = {
         jungle = { damage = 8 toughness = 4 }
         forest = { damage = 8 toughness = 4 }
@@ -992,6 +1014,7 @@ shomer = {
     pursuit = 0
     screen = 40
 
+    control_value = 2
     counters = {
         heavy_infantry = 1
     }
@@ -1028,6 +1051,7 @@ garudas = {
     pursuit = 24
     screen = 0
 
+    control_value = 6
     terrain_bonus = {
         jungle = { damage = 8 }
         forest = { damage = 8 }
@@ -1076,6 +1100,7 @@ khandayat = {
     pursuit = 0
     screen = 0
 
+    control_value = 4
     terrain_bonus = {
         jungle = { damage = 12 toughness = 8 }
     }
@@ -1120,6 +1145,7 @@ mountaineer = {
     pursuit = 0
     screen = 0
 
+    control_value = 4
     terrain_bonus = {
         mountains = { damage = 12 toughness = 12 }
         desert_mountains = { damage = 12 toughness = 12 }
@@ -1169,6 +1195,7 @@ sahel_horsemen = {
     pursuit = 30
     screen = 30
 
+    control_value = 4
     terrain_bonus = {
         drylands = { damage = 15 toughness = 3 }
         floodplains = { damage = 15 toughness = 3 }
@@ -1207,6 +1234,7 @@ guinea_warrior = { #AKA Guinean uplander
     pursuit = 0
     screen = 20
 
+    control_value = 2
     terrain_bonus = {
         forest = { damage = 10 toughness = 8 }
         hills = { damage = 6 toughness = 4 }
@@ -1249,6 +1277,7 @@ sarawit = { #AKA Ethiopian mountaineer
     pursuit = 0
     screen = 10
 
+    control_value = 4
     terrain_bonus = {
         mountains = { damage = 12 toughness = 10 }
         desert_mountains = { damage = 10 toughness = 8 }
@@ -1279,6 +1308,7 @@ abudrar = { #AKA Jabali - Berber mountaineer
     pursuit = 20
     screen = 10
 
+    control_value = 2
     terrain_bonus = {
         desert_mountains = { damage = 10 toughness = 8 }
         mountains = { damage = 8 toughness = 6 }
@@ -1324,6 +1354,7 @@ zbrojnosh = {
     pursuit = 0
     screen = 10
 
+    control_value = 4
     terrain_bonus = {
         hills = { damage = 8 toughness = 5 }
         mountains = { damage = 6 }
@@ -1370,6 +1401,7 @@ palace_guards = {
     pursuit = 0
     screen = 20
 
+    control_value = 4
     terrain_bonus = {
         jungle = { damage = 10 toughness = 6 }
         hills = { damage = 8 toughness = 4 }
@@ -1414,6 +1446,7 @@ shenbigong = {
     pursuit = 0
     screen = 0
 
+    control_value = 4
     terrain_bonus = {
         hills = { damage = 10 toughness = 4 }
         mountains = { damage = 8 toughness = 2 }
@@ -1448,6 +1481,8 @@ guanch_vaulter = {
     toughness = 12
     pursuit = 15
     screen = 20
+
+    control_value = 2
     siege_value = 0.1
 
     terrain_bonus = {
@@ -1465,7 +1500,6 @@ guanch_vaulter = {
     low_maintenance_cost = { gold = guanch_vaulter_low_maint_cost }
     high_maintenance_cost = { gold = guanch_vaulter_high_maint_cost }
     provision_cost = @provisions_cost_infantry_moderate
-
 
     stack = 100
     ai_quality = { value = culture_ai_weight_skirmishers }

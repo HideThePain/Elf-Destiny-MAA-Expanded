@@ -1,4 +1,4 @@
-﻿# standard costs
+# standard costs
 @maa_buy_cost = 150
 @maa_low_maintenance_cost = 1.0
 @maa_high_maintenance_cost = 5.0
@@ -28,6 +28,7 @@ asawira = { #Iranian knights in early caliphal armies. Can be restored as a mili
     pursuit = 35
     screen = 10
 
+    control_value = 6
     terrain_bonus = {
         plains = { damage = 30 }
         drylands = { damage = 30 }
@@ -81,6 +82,7 @@ tarkhan = {
     pursuit = 30
     screen = 10
 
+    control_value = 10
     terrain_bonus = {
         oasis = { damage = 30 }
         drylands = { damage = 25 }
@@ -140,6 +142,7 @@ zupin_warrior = {
     pursuit = 0
     screen = 10
 
+    control_value = 2
     can_recruit = {
         OR = {
             AND = {
@@ -196,6 +199,7 @@ tawashi = {
     pursuit = 30
     screen = 30
 
+    control_value = 4
     terrain_bonus = {
         plains = { damage = 10 }
         drylands = { damage = 10 }

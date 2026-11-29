@@ -1,4 +1,4 @@
-﻿# standard costs
+# standard costs
 @maa_buy_cost = 150
 @maa_low_maintenance_cost = 1.0
 @maa_high_maintenance_cost = 3.5
@@ -47,6 +47,7 @@ accolade_maa_archers = {
     pursuit = 0
     screen = 0
 
+    control_value = 2
     terrain_bonus = {
         hills = { damage = 20 toughness = 8 }
         forest = { toughness = 8 screen = 8 }
@@ -110,6 +111,7 @@ accolade_maa_skirmishers = {
     pursuit = 16
     screen = 20
 
+    control_value = 2
     terrain_bonus = {
         forest = { damage = 8 toughness = 12 }
         taiga = { damage = 8 toughness = 12 }
@@ -119,7 +121,6 @@ accolade_maa_skirmishers = {
     counters = {
         heavy_infantry = 2
     }
-
 
     buy_cost = { gold = accolade_skirmisher_recruitment_cost }
     low_maintenance_cost = { gold = skirmisher_low_maint_cost }
@@ -175,6 +176,7 @@ accolade_maa_pikes = {
     pursuit = 0
     screen = 0
 
+    control_value = 4
     terrain_bonus = {
         mountains = { toughness = 24 }
         desert_mountains = { toughness = 24 }
@@ -242,6 +244,7 @@ accolade_maa_outriders = {
     pursuit = 40
     screen = 40
 
+    control_value = 4
     terrain_bonus = {
         plains = { damage = 30 }
         drylands = { damage = 30 }
@@ -315,6 +318,7 @@ accolade_maa_vanguards = {
     pursuit = 0
     screen = 0
 
+    control_value = 4
     counters = {
         pikemen = 2
         peasant_militia = 4
@@ -375,6 +379,7 @@ accolade_maa_lancers = {
     pursuit = 40
     screen = 0
 
+    control_value = 8
     terrain_bonus = {
         plains = { damage = 60 }
         drylands = { damage = 60 }
@@ -447,6 +452,7 @@ accolade_maa_crossbowers = {
     pursuit = 0
     screen = 0
 
+    control_value = 4
     terrain_bonus = {
         hills = { damage = 20 }
         plains = { toughness = -4 }
@@ -515,6 +521,7 @@ accolade_maa_cameliers = {
     pursuit = 30
     screen = 30
 
+    control_value = 2
     terrain_bonus = {
         desert = { damage = 40 toughness = 16 }
         drylands = { damage = 30 toughness = 16 }
@@ -578,6 +585,7 @@ accolade_maa_elephantiers = {
     pursuit = 0
     screen = 0
 
+    control_value = 8
     siege_value = 0.2
 
     terrain_bonus = {
@@ -642,6 +650,7 @@ accolade_maa_horse_archers = {
     pursuit = 40
     screen = 30
 
+    control_value = 4
     terrain_bonus = {
         steppe = { damage = 45 }
         plains = { damage = 20 }
@@ -679,6 +688,7 @@ accolade_maa_handgunners = {
     pursuit = 0
     screen = 5
 
+    control_value = 4
     can_recruit = {
         any_active_accolade = {
             primary_type = {

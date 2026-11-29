@@ -1,4 +1,4 @@
-﻿# standard costs
+# standard costs
 @maa_buy_cost = 150
 @maa_low_maintenance_cost = 1.0
 @maa_high_maintenance_cost = 5.0
@@ -20,7 +20,6 @@
 @provisions_cost_special_expensive = 18
 @provisions_cost_special_bankrupting = 24
 
-
 emishi_horse_archers = {
     type = archer_cavalry
 
@@ -29,6 +28,7 @@ emishi_horse_archers = {
     pursuit = 35
     screen = 30
 
+    control_value = 4
     terrain_bonus = {
         forest = { damage = 12 pursuit = 12 }
         plains = { damage = 6 pursuit = 8 }
@@ -76,6 +76,7 @@ japanese_horse_archers = {
     pursuit = 40
     screen = 20
 
+    control_value = 4
     terrain_bonus = {
         steppe = { damage = 20 }
         plains = { damage = 20 }
@@ -129,6 +130,7 @@ warrior_monks = {
     pursuit = 0
     screen = 20
 
+    control_value = 4
     terrain_bonus = {
         mountains = { toughness = 8 }
         desert_mountains = { toughness = 8 }
@@ -188,6 +190,7 @@ fire_lancers = {
     pursuit = 0
     screen = 0
 
+    control_value = 4
     can_recruit = {
         gunpowder_raise_limit_existing_gunpowder_units < gunpowder_raise_limit_existing_gunpowder_buildings	# one powder magazine must be owned to support three handgunner regiments, regardless of maa size
         culture = { has_cultural_parameter = unlock_fire_lancers_units }
@@ -241,6 +244,7 @@ gakgung_archers = {
     pursuit = 0
     screen = 0
 
+    control_value = 2
     terrain_bonus = {
         hills = { damage = 10 toughness = 6 }
         terraced_hills = { damage = 10 toughness = 6 }
@@ -273,6 +277,7 @@ ballista_elephant = {
     pursuit = 30
     screen = 20
 
+    control_value = 10
     siege_value = 0.1
 
     can_recruit = {
@@ -329,6 +334,7 @@ pesilat_warriors = {
     pursuit = 12
     screen = 5
 
+    control_value = 2
     can_recruit = {
         valid_for_maa_trigger = { PARAMETER = unlock_maa_pesilat }
         NOT = {
@@ -373,6 +379,7 @@ samurai = {
     pursuit = 12
     screen = 0
 
+    control_value = 6
     can_recruit = {
         valid_for_maa_trigger = { PARAMETER = unlock_infantry_samurai_units }
         NOT = {
@@ -419,6 +426,7 @@ zhanmadao_infantry = {
     pursuit = 0
     screen = 0
 
+    control_value = 4
     can_recruit = {
         valid_for_maa_trigger = { PARAMETER = unlock_zhanmadao }
         OR = {
@@ -471,6 +479,7 @@ tiefutu = {
     pursuit = 15
     screen = 10
 
+    control_value = 10
     terrain_bonus = {
         plains = { damage = 30 toughness = 5 }
         drylands = { damage = 30 }
@@ -524,6 +533,7 @@ burenjia = {
     pursuit = 0
     screen = 0
 
+    control_value = 4
     can_recruit = {
         valid_for_maa_trigger = { PARAMETER = unlock_burenjia }
         NOT = {
@@ -572,6 +582,7 @@ rocket_carts = {
     pursuit = 0
     screen = 0
 
+    control_value = 2
     siege_value = 0.1
 
     terrain_bonus = {
@@ -596,7 +607,6 @@ rocket_carts = {
     ai_quality = { value = @[cultural_maa_extra_ai_score + 200] }
     icon = hwacha
 }
-
 
 ballista = {
     type = siege_weapon
