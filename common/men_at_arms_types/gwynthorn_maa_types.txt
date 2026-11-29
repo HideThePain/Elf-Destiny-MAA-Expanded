@@ -197,6 +197,8 @@ gwynthorn_noble_protectors = {
 #     toughness = 820
 #     screen = 120
     
+
+#     control_value = @elf_cv_t5
 #     siege_tier = 4
 # 	siege_value = 0.5
 

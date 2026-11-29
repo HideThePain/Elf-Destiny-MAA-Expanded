@@ -211,6 +211,7 @@ daelurin_highlanders = {
 #     pursuit = 100
 #     screen = 40
 
+#     control_value = @elf_cv_t5
 #     terrain_bonus = {
 #         forest = { damage = 50 pursuit = 50 screen = 50 }
 #         taiga = { damage = 50 pursuit = 50 screen = 50 }

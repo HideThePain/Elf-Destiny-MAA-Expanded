@@ -211,6 +211,7 @@ thundarael_griffin_riders = {
 #     pursuit = 20
 #     screen = 20
 
+#     control_value = @elf_cv_drake
 #     siege_tier = 4
 #     siege_value = 0.5
 

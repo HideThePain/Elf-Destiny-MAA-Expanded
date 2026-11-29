@@ -191,6 +191,7 @@ valerith_gendarmes = {
 #     pursuit = 77
 #     screen = 77
 
+#     control_value = @elf_cv_t5
 #     terrain_bonus = {
 #         forest = { damage = 200 toughness = 20 pursuit = 30 screen = 10 }
 #         taiga = { damage = 200 toughness = 20 pursuit = 30 screen = 10 }

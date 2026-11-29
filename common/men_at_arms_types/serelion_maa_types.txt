@@ -201,6 +201,7 @@ serelion_paladins = {
 #     pursuit = 10
 #     screen = 40
 
+#     control_value = @elf_cv_drake
 #     siege_tier = 4
 #     siege_value = 0.5
 
