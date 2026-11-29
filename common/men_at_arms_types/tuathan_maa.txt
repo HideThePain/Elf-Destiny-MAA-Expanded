@@ -1,4 +1,42 @@
-﻿tuathan_seelie_warriors = {
+############################################################
+# Elf MAA tiering - keep this block identical across every elf MAA file.
+# Canonical source: common/men_at_arms_types/_elf_tier_constants.info
+# Tune there first, then propagate here.
+############################################################
+
+# control_value - 1.21 Control budget cost per regiment
+@elf_cv_t1 = 2       # Common elf
+@elf_cv_t2 = 4       # Elven Professionalism
+@elf_cv_t3 = 6       # Elf culture unique
+@elf_cv_t4 = 10      # Royal Blood
+@elf_cv_t5 = 16      # Legendary
+@elf_cv_drake = 24   # Honored drakes (god-tier flying)
+
+# T1-T3 gold cost multipliers
+@elf_cost_mult_t1 = 1.5
+@elf_cost_mult_t2 = 1.5
+@elf_cost_mult_t3 = 5
+
+# T4 Royal Blood: prestige recruit, gold maint - uses base + multiplier
+@elf_t4_prestige_base       = 1000
+@elf_t4_low_maint_gold_base  = 1.0
+@elf_t4_high_maint_gold_base = 1.67
+@elf_cost_mult_t4 = 2
+
+# T5 Legendary: piety recruit, piety maint - uses base + multiplier
+@elf_t5_piety_base           = 2000
+@elf_t5_low_maint_piety_base = 2.0
+@elf_t5_high_maint_piety_base= 4.0
+@elf_cost_mult_t5 = 2
+
+# Provision multipliers
+@elf_prov_mult_t1 = 1
+@elf_prov_mult_t2 = 1
+@elf_prov_mult_t3 = 2
+@elf_prov_mult_t4 = 3
+@elf_prov_mult_t5 = 4
+
+tuathan_seelie_warriors = {
     type = heavy_infantry
     stack = 50
 
@@ -7,6 +45,7 @@
     pursuit = 20
     screen = 10
 
+    control_value = @elf_cv_t3
     terrain_bonus = {
         forest = { damage = 10 toughness = 10 }
         taiga = { damage = 10 toughness = 10 }
@@ -50,6 +89,7 @@ tuathan_seelie_archons = {
     pursuit = 30
     screen = 100
 
+    control_value = @elf_cv_t3
     terrain_bonus = {
         forest = { damage = 10 toughness = 10 screen = 20 }
         taiga = { damage = 10 toughness = 10 screen = 20 }
@@ -100,6 +140,7 @@ tuathan_seelie_archers = {
     pursuit = 20
     screen = 10
 
+    control_value = @elf_cv_t3
     terrain_bonus = {
         forest = { damage = 10 toughness = 10 screen = 10 pursuit = 10 }
         taiga = { damage = 10 toughness = 10 screen = 10 pursuit = 10 }

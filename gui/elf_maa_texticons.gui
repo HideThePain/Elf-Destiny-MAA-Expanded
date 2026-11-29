@@ -539,9 +539,9 @@ texticon = {
 }
 
 texticon = {
-    icon = astrion_elven_bear_riders_icon
+    icon = astrion_exalted_bear_riders_icon
     iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/astrion_elven_bear_riders.dds"
+        texture = "gfx/interface/icons/regimenttypes/astrion_exalted_bear_riders.dds"
         size = { 25 25 }
         offset = { 0 6 }
         fontsize = 16
