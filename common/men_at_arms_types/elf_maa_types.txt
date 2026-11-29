@@ -1,4 +1,42 @@
-﻿@cultural_spark_maa_extra_ai_score = 80
+############################################################
+# Elf MAA tiering - keep this block identical across every elf MAA file.
+# Canonical source: common/men_at_arms_types/_elf_tier_constants.info
+# Tune there first, then propagate here.
+############################################################
+
+# control_value - 1.21 Control budget cost per regiment
+@elf_cv_t1 = 2       # Common elf
+@elf_cv_t2 = 4       # Elven Professionalism
+@elf_cv_t3 = 6       # Elf culture unique
+@elf_cv_t4 = 10      # Royal Blood
+@elf_cv_t5 = 16      # Legendary
+@elf_cv_drake = 24   # Honored drakes (god-tier flying)
+
+# T1-T3 gold cost multipliers
+@elf_cost_mult_t1 = 1.5
+@elf_cost_mult_t2 = 1.5
+@elf_cost_mult_t3 = 5
+
+# T4 Royal Blood: prestige recruit, gold maint - uses base + multiplier
+@elf_t4_prestige_base       = 1000
+@elf_t4_low_maint_gold_base  = 1.0
+@elf_t4_high_maint_gold_base = 1.67
+@elf_cost_mult_t4 = 2
+
+# T5 Legendary: piety recruit, piety maint - uses base + multiplier
+@elf_t5_piety_base           = 2000
+@elf_t5_low_maint_piety_base = 2.0
+@elf_t5_high_maint_piety_base= 4.0
+@elf_cost_mult_t5 = 2
+
+# Provision multipliers
+@elf_prov_mult_t1 = 1
+@elf_prov_mult_t2 = 1
+@elf_prov_mult_t3 = 2
+@elf_prov_mult_t4 = 3
+@elf_prov_mult_t5 = 4
+
+@cultural_spark_maa_extra_ai_score = 80
 
 @provisions_cost_infantry_cheap = 3
 @provisions_cost_infantry_moderate = 7
@@ -24,6 +62,7 @@ fey_archers = {
     pursuit = 15
     screen = 15
 
+    control_value = @elf_cv_t1
     terrain_bonus = {
         forest = { damage = 12 toughness = 6 pursuit = 5 screen = 5 }
         jungle = { damage = 12 toughness = 6 pursuit = 5 screen = 5 }
@@ -61,7 +100,6 @@ fey_archers = {
     icon = fey_archers
 }
 
-
 elite_bow_knights = {
     type = archers
     stack = 80
@@ -71,6 +109,7 @@ elite_bow_knights = {
     pursuit = 25
     screen = 15
 
+    control_value = @elf_cv_t1
     terrain_bonus = {
         forest = { damage = 12 toughness = 6 pursuit = 5 screen = 5 }
         jungle = { damage = 12 toughness = 6 pursuit = 5 screen = 5 }
@@ -81,7 +120,7 @@ elite_bow_knights = {
     counters = {
         heavy_infantry = 1
         heavy_cavalry = 1
-        archer_cavalry 0.5
+        archer_cavalry = 0.5
         flying_units = 0.5
     }
 
@@ -118,6 +157,8 @@ wolf_riders = {
     toughness = 22
     pursuit = 65
     screen = 30
+
+    control_value = @elf_cv_t1
     terrain_bonus = {
         forest = { damage = 25 toughness = 10 pursuit = 35 screen = 25 }
         taiga = { damage = 25 toughness = 10 pursuit = 35 screen = 25 }
@@ -167,6 +208,7 @@ direwolf_riders = {
     pursuit = 75
     screen = 40
 
+    control_value = @elf_cv_t2
     terrain_bonus = {
         forest = { damage = 25 toughness = 10 pursuit = 35 screen = 25 }
         taiga = { damage = 25 toughness = 10 pursuit = 35 screen = 25 }
@@ -212,7 +254,6 @@ direwolf_riders = {
     ai_quality = { value = culture_ai_weight_heavy_cavalry }
 }
 
-
 elk_archers = {
     type = archer_cavalry
     stack = 80
@@ -222,6 +263,7 @@ elk_archers = {
     pursuit = 60
     screen = 60
 
+    control_value = @elf_cv_t1
     terrain_bonus = {
 		steppe = { damage = 25 pursuit = 5 screen = 5}
 		plains = { damage = 20 pursuit = 5 screen = 5}
@@ -272,6 +314,7 @@ warband_ravagers = {
     pursuit = 25
     screen = 20
 
+    control_value = @elf_cv_t1
     terrain_bonus = {
 		steppe = { damage = -10 }
 		plains = { damage = -10 }
@@ -305,7 +348,6 @@ warband_ravagers = {
     high_maintenance_cost = { prestige = warband_ravagers_high_maint_cost }
     provision_cost = @provisions_cost_infantry_cheap
 
-    stack = 50
     ai_quality = { value = @cultural_spark_maa_extra_ai_score }
     icon = warband_ravagers
 }
@@ -319,6 +361,7 @@ warband_vanguard = {
     pursuit = 10
     screen = 25
 
+    control_value = @elf_cv_t1
     terrain_bonus = {
 		steppe = { damage = -10 }
 		plains = { damage = -10 }
@@ -355,7 +398,6 @@ warband_vanguard = {
     high_maintenance_cost = { prestige = warband_vanguard_high_maint_cost }
     provision_cost = @provisions_cost_infantry_cheap
 
-    stack = 50
     ai_quality = { value = @cultural_spark_maa_extra_ai_score }
     icon = warband_vanguard
 }
@@ -369,6 +411,7 @@ feywind_cavaliers = {
     pursuit = 60
     screen = 30
 
+    control_value = @elf_cv_t1
     terrain_bonus = {
         plains = { damage = 10 }
         drylands = { damage = 10 }

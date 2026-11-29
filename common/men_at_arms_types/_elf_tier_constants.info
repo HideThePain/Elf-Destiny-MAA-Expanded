@@ -1,0 +1,50 @@
+############################################################
+# Elf MAA tiering - CANONICAL constants
+############################################################
+# This is a reference/documentation file (.info, not loaded by
+# the game). Every elf MAA file duplicates this block verbatim
+# at its top so each file can reference the @-defines. When you
+# tune the mod's balance, change the values HERE first, then
+# copy the whole block into every elf_*.txt / *_elf_maa.txt /
+# *_maa_types.txt / *_maa.txt file.
+#
+# Tiers:
+#   T1 Common Elf          - base elf cultures, ~score 1800-3100
+#   T2 Elven Professionalism - highguard family,  ~score 3200
+#   T3 Elf Culture Unique  - per-culture rosters, ~score 3600
+#   T4 Royal Blood         - bloodline/royal,     ~score 4200
+#   T5 Legendary (locked)  - piety-buy relics,    ~score 5000
+############################################################
+
+# control_value - 1.21 Control budget cost per regiment
+@elf_cv_t1 = 2       # Common elf
+@elf_cv_t2 = 4       # Elven Professionalism
+@elf_cv_t3 = 6       # Elf culture unique
+@elf_cv_t4 = 10      # Royal Blood
+@elf_cv_t5 = 16      # Legendary
+@elf_cv_drake = 24   # Honored drakes (god-tier flying)
+
+# T1-T3 gold cost multipliers (applied to vanilla script_values like
+# heavy_infantry_recruitment_cost / bowmen_low_maint_cost / etc.)
+@elf_cost_mult_t1 = 1.5
+@elf_cost_mult_t2 = 1.5
+@elf_cost_mult_t3 = 5
+
+# T4 Royal Blood: prestige recruit, gold maint - uses base + multiplier
+@elf_t4_prestige_base       = 1000    # recruit base
+@elf_t4_low_maint_gold_base  = 1.0    # low maint base
+@elf_t4_high_maint_gold_base = 1.67   # high maint base
+@elf_cost_mult_t4 = 2                 # 2x base -> prestige 2000, gold 2/3.33
+
+# T5 Legendary: piety recruit, piety maint - uses base + multiplier
+@elf_t5_piety_base           = 2000   # recruit base
+@elf_t5_low_maint_piety_base = 2.0    # low maint base
+@elf_t5_high_maint_piety_base= 4.0    # high maint base
+@elf_cost_mult_t5 = 2                 # 2x base -> piety 4000, piety 4/8
+
+# Provision multipliers (applied to vanilla @provisions_cost_* defines)
+@elf_prov_mult_t1 = 1
+@elf_prov_mult_t2 = 1
+@elf_prov_mult_t3 = 2
+@elf_prov_mult_t4 = 3
+@elf_prov_mult_t5 = 4
