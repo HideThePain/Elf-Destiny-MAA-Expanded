@@ -1,0 +1,40 @@
+# Submod on_actions for the MAA 1.21 rebalance.
+#
+# Fix for B5 (Serelion starts with Legionnaires):
+# The parent Elf Destiny mod's elf_destiny_on_game_start runs line
+#     culture:elf_culture_serelion = { add_innovation = innovation_legionnaires }
+# which grants Vanilla Praetorians to every Serelion-cultured ruler at game
+# start, bypassing innovation_legionnaires' usual culture:roman gate. That
+# duplicates / clashes with Serelion's own Royal Blood roster (longbow_knights,
+# swordmasters, paladins) and reads as nonsense since Serelion isn't Roman-
+# themed (Romaviri is the Roman-themed elf culture in this mod).
+#
+# We can't rewrite the parent's on_action from here without forking it, so we
+# run AFTER the parent on on_game_start_after_lobby and strip the innovation
+# back off. This is a surgical fix for the specific leaked innovation; the
+# vanilla potential block for innovation_legionnaires will still gate research
+# normally for everyone else.
+on_game_start_after_lobby = {
+    on_actions = {
+        elf_maa_rebalance_remove_legacy_innovations
+    }
+}
+
+elf_maa_rebalance_remove_legacy_innovations = {
+    effect = {
+        # Parent mod grants Serelion innovation_legionnaires at on_game_start.
+        # Strip it so Serelion rulers don't come pre-loaded with vanilla
+        # Praetorians on top of their Royal Blood units.
+        if = {
+            limit = {
+                exists = culture:elf_culture_serelion
+                culture:elf_culture_serelion = {
+                    has_innovation = innovation_legionnaires
+                }
+            }
+            culture:elf_culture_serelion = {
+                remove_innovation = innovation_legionnaires
+            }
+        }
+    }
+}
