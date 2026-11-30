@@ -40,7 +40,7 @@ deepwood_elven_caretakers = {
     type = archers
     stack = 50
 
-    damage = 200
+    damage = 188
     toughness = 26
     pursuit = 25
     screen = 20
@@ -70,9 +70,9 @@ deepwood_elven_caretakers = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { gold = 150 }
-    low_maintenance_cost = { gold = 0.7 }
-    high_maintenance_cost = { gold = 2.1 }
+    buy_cost = { gold = 250 }
+    low_maintenance_cost = { gold = 1.0 }
+    high_maintenance_cost = { gold = 3.0 }
     provision_cost = @provisions_cost_infantry_expensive
 
     ai_quality = { value = @cultural_spark_maa_extra_ai_score }
@@ -130,7 +130,7 @@ deepwood_elven_hornets = {
     type = pikemen
     stack = 50
 
-    damage = 120
+    damage = 112
     toughness = 44
     pursuit = 20
     screen = 20
@@ -158,9 +158,9 @@ deepwood_elven_hornets = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { gold = 150 }
-    low_maintenance_cost = { gold = 0.7 }
-    high_maintenance_cost = { gold = 2.1 }
+    buy_cost = { gold = 250 }
+    low_maintenance_cost = { gold = 1.0 }
+    high_maintenance_cost = { gold = 3.0 }
     provision_cost = @provisions_cost_infantry_cheap
 
     ai_quality = { value = @cultural_spark_maa_extra_ai_score }

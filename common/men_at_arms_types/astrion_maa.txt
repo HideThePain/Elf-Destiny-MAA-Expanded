@@ -90,7 +90,7 @@ astrion_enchanted_crossbowmen = {
     type = archers
     stack = 50
 
-    damage = 130
+    damage = 120
     toughness = 40
     pursuit = 15
     screen = 10
@@ -125,9 +125,9 @@ astrion_enchanted_crossbowmen = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { gold = 150 }
-    low_maintenance_cost = { gold = 0.7 }
-    high_maintenance_cost = { gold = 2.1 }
+    buy_cost = { gold = 250 }
+    low_maintenance_cost = { gold = 1.0 }
+    high_maintenance_cost = { gold = 3.0 }
     provision_cost = @provisions_cost_infantry_expensive
 
     ai_quality = { value = @cultural_spark_maa_extra_ai_score }
@@ -138,7 +138,7 @@ astrion_heavy_halberdiers = {
     type = pikemen
     stack = 50
 
-    damage = 74
+    damage = 68
     toughness = 70
     pursuit = 0
     screen = 50
@@ -172,9 +172,9 @@ astrion_heavy_halberdiers = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { gold = 150 }
-    low_maintenance_cost = { gold = 0.7 }
-    high_maintenance_cost = { gold = 2.1 }
+    buy_cost = { gold = 250 }
+    low_maintenance_cost = { gold = 1.0 }
+    high_maintenance_cost = { gold = 3.0 }
     provision_cost = @provisions_cost_infantry_expensive
 
     ai_quality = { value = @cultural_spark_maa_extra_ai_score }

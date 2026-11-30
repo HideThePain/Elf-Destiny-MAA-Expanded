@@ -40,7 +40,7 @@ daelurin_whitevale_warriors = {
     type = heavy_infantry
     stack = 50
 
-    damage = 130
+    damage = 122
     toughness = 60
     pursuit = 10
     screen = 25
@@ -82,7 +82,7 @@ daelurin_whitevale_warriors = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { prestige = 2000 }
+    buy_cost = { prestige = 1000 }
     low_maintenance_cost = { gold = 1.5 }
     high_maintenance_cost = { gold = 2.5 }
     provision_cost = @provisions_cost_infantry_expensive
@@ -137,7 +137,7 @@ daelurin_wolf_riders = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { prestige = 2000 }
+    buy_cost = { prestige = 1000 }
     low_maintenance_cost = { gold = 1.8 }
     high_maintenance_cost = { gold = 3 }
     provision_cost = @provisions_cost_cavalry_expensive
@@ -150,7 +150,7 @@ daelurin_highlanders = {
     type = skirmishers
     stack = 50
 
-    damage = 150
+    damage = 142
     toughness = 50
     pursuit = 30
     screen = 20
@@ -192,7 +192,7 @@ daelurin_highlanders = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { prestige = 2000 }
+    buy_cost = { prestige = 1000 }
     low_maintenance_cost = { gold = 1.5 }
     high_maintenance_cost = { gold = 2.5 }
     provision_cost = @provisions_cost_special_expensive

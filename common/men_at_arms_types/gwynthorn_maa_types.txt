@@ -40,7 +40,7 @@ gwynthorn_axeguard = {
     type = heavy_infantry
     stack = 50
 
-    damage = 160
+    damage = 168
     toughness = 42
     pursuit = 30
     screen = 10
@@ -76,7 +76,7 @@ gwynthorn_axeguard = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { prestige = 2000 }
+    buy_cost = { prestige = 1000 }
     low_maintenance_cost = { gold = 1.5 }
     high_maintenance_cost = { gold = 2.5 }
     provision_cost = @provisions_cost_infantry_expensive
@@ -128,7 +128,7 @@ gwynthorn_horse_archers = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { prestige = 2000 }
+    buy_cost = { prestige = 1000 }
     low_maintenance_cost = { gold = 1.8 }
     high_maintenance_cost = { gold = 3 }
     provision_cost = @provisions_cost_cavalry_cheap
@@ -179,7 +179,7 @@ gwynthorn_noble_protectors = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { prestige = 2000 }
+    buy_cost = { prestige = 1000 }
     low_maintenance_cost = { gold = 1.5 }
     high_maintenance_cost = { gold = 2.5 }
     provision_cost = @provisions_cost_infantry_cheap

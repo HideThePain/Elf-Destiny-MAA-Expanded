@@ -40,7 +40,7 @@ alfar_warriors_of_the_old_ways = {
     type = heavy_infantry
     stack = 50
 
-    damage = 130
+    damage = 120
     toughness = 40
     pursuit = 30
     screen = 20
@@ -77,9 +77,9 @@ alfar_warriors_of_the_old_ways = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { gold = 150 }
-    low_maintenance_cost = { gold = 0.7 }
-    high_maintenance_cost = { gold = 2.1}
+    buy_cost = { gold = 250 }
+    low_maintenance_cost = { gold = 1.0 }
+    high_maintenance_cost = { gold = 3.0 }
     provision_cost = @provisions_cost_infantry_expensive
 
     ai_quality = { value = @cultural_spark_maa_extra_ai_score }
@@ -90,7 +90,7 @@ alfar_tribal_outriders = {
     type = light_cavalry
     stack = 50
 
-    damage = 170
+    damage = 160
     toughness = 30
     pursuit = 60
     screen = 20
@@ -127,9 +127,9 @@ alfar_tribal_outriders = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { gold = 250 }
-    low_maintenance_cost = { gold = 0.8 }
-    high_maintenance_cost = { gold = 2.4 }
+    buy_cost = { gold = 350 }
+    low_maintenance_cost = { gold = 1.15 }
+    high_maintenance_cost = { gold = 3.45 }
     provision_cost = @provisions_cost_cavalry_cheap
 
     ai_quality = { value = @cultural_spark_maa_extra_ai_score }
@@ -140,7 +140,7 @@ alfar_mountain_archers = {
     type = archers
     stack = 50
 
-    damage = 238
+    damage = 225
     toughness = 22
     pursuit = 25
     screen = 10
@@ -179,9 +179,9 @@ alfar_mountain_archers = {
         flying_units = 0.5
     }
 
-    buy_cost = { gold = 150 }
-    low_maintenance_cost = { gold = 0.7 }
-    high_maintenance_cost = { gold = 2.1 }
+    buy_cost = { gold = 250 }
+    low_maintenance_cost = { gold = 1.0 }
+    high_maintenance_cost = { gold = 3.0 }
     provision_cost = @provisions_cost_infantry_cheap
 
     ai_quality = { value = @cultural_spark_maa_extra_ai_score }

@@ -40,7 +40,7 @@ romaviri_palatini = {
     type = heavy_infantry
     stack = 40
 
-    damage = 115
+    damage = 108
     toughness = 75
     pursuit = 5
     screen = 15
@@ -72,9 +72,9 @@ romaviri_palatini = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { gold = 150 }
-    low_maintenance_cost = { gold = 0.7 }
-    high_maintenance_cost = { gold = 2.1 }
+    buy_cost = { gold = 250 }
+    low_maintenance_cost = { gold = 1.0 }
+    high_maintenance_cost = { gold = 3.0 }
     provision_cost = @provisions_cost_infantry_expensive
 
     ai_quality = { value = @cultural_spark_maa_extra_ai_score }
@@ -131,7 +131,7 @@ romaviri_steel_archers = {
     type = archers
     stack = 50
 
-    damage = 188
+    damage = 178
     toughness = 28
     pursuit = 50
     screen = 0
@@ -166,9 +166,9 @@ romaviri_steel_archers = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { gold = 150 }
-    low_maintenance_cost = { gold = 0.7 }
-    high_maintenance_cost = { gold = 2.1 }
+    buy_cost = { gold = 250 }
+    low_maintenance_cost = { gold = 1.0 }
+    high_maintenance_cost = { gold = 3.0 }
     provision_cost = @provisions_cost_special_expensive
 
     ai_quality = { value = @cultural_spark_maa_extra_ai_score }

@@ -40,7 +40,7 @@ valerith_rangers = {
     type = archers
     stack = 50
 
-    damage = 230
+    damage = 250
     toughness =28
     pursuit = 20
     screen = 15
@@ -76,7 +76,7 @@ valerith_rangers = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { prestige = 2000 }
+    buy_cost = { prestige = 1000 }
     low_maintenance_cost = { gold = 1.5 }
     high_maintenance_cost = { gold = 2.5 }
     provision_cost = @provisions_cost_special_expensive
@@ -124,8 +124,8 @@ valerith_shining_clerics = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { prestige = 2000 }
-    low_maintenance_cost = { piety = spark_wielder_low_maint_cost } 
+    buy_cost = { prestige = 1000 }
+    low_maintenance_cost = { piety = spark_wielder_low_maint_cost }
     high_maintenance_cost = { piety = spark_wielder_high_maint_cost }
     provision_cost = @provisions_cost_infantry_cheap
 
@@ -137,7 +137,7 @@ valerith_gendarmes = {
     type = heavy_cavalry
     stack = 25
 
-    damage = 300
+    damage = 320
     toughness = 90
     pursuit = 20
     screen = 20
@@ -172,7 +172,7 @@ valerith_gendarmes = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { prestige = 2000 }
+    buy_cost = { prestige = 1000 }
     low_maintenance_cost = { gold = 1.8 }
     high_maintenance_cost = { gold = 3 }
     provision_cost = @provisions_cost_cavalry_bankrupting

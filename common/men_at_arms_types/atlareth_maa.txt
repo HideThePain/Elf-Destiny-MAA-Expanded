@@ -40,7 +40,7 @@ atlareth_atlantic_katapeltes = {
     type = heavy_infantry
     stack = 50
 
-    damage = 90
+    damage = 85
     toughness = 60
     pursuit = 20
     screen = 10
@@ -71,9 +71,9 @@ atlareth_atlantic_katapeltes = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { gold = 150 }
-    low_maintenance_cost = { gold = 0.7 }
-    high_maintenance_cost = { gold = 2.1 }
+    buy_cost = { gold = 250 }
+    low_maintenance_cost = { gold = 1.0 }
+    high_maintenance_cost = { gold = 3.0 }
     provision_cost = @provisions_cost_infantry_expensive
 
     ai_quality = { value = @cultural_spark_maa_extra_ai_score }
@@ -84,7 +84,7 @@ atlareth_atlantic_heavy_crossbowmen = {
     type = archers
     stack = 50
 
-    damage = 150
+    damage = 140
     toughness = 35
     pursuit = 10
     screen = 15
@@ -118,9 +118,9 @@ atlareth_atlantic_heavy_crossbowmen = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { gold = 150 }
-    low_maintenance_cost = { gold = 0.7 }
-    high_maintenance_cost = { gold = 2.1 }
+    buy_cost = { gold = 250 }
+    low_maintenance_cost = { gold = 1.0 }
+    high_maintenance_cost = { gold = 3.0 }
     provision_cost = @provisions_cost_cavalry_cheap
 
     ai_quality = { value = @cultural_spark_maa_extra_ai_score }
@@ -131,7 +131,7 @@ atlareth_azure_serpent_guard = {
     type = pikemen
     stack = 50
 
-    damage = 68
+    damage = 63
     toughness = 75
     pursuit = 10
     screen = 50
@@ -164,9 +164,9 @@ atlareth_azure_serpent_guard = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { gold = 150 }
-    low_maintenance_cost = { gold = 0.7 }
-    high_maintenance_cost = { gold = 2.1 }
+    buy_cost = { gold = 250 }
+    low_maintenance_cost = { gold = 1.0 }
+    high_maintenance_cost = { gold = 3.0 }
     provision_cost = @provisions_cost_infantry_cheap
 
     ai_quality = { value = @cultural_spark_maa_extra_ai_score }

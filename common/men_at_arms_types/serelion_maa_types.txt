@@ -79,7 +79,7 @@ serelion_longbow_knights = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { prestige = 2000 }
+    buy_cost = { prestige = 1000 }
     low_maintenance_cost = { gold = 1.5 }
     high_maintenance_cost = { gold = 2.5 }
     provision_cost = @provisions_cost_special_expensive
@@ -92,7 +92,7 @@ serelion_swordmasters = {
     type = heavy_infantry
     stack = 10
 
-    damage = 900
+    damage = 950
     toughness = 180
     pursuit = 10
     screen = 30
@@ -130,7 +130,7 @@ serelion_swordmasters = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { prestige = 2000 }
+    buy_cost = { prestige = 1000 }
     low_maintenance_cost = { gold = 1.5 }
     high_maintenance_cost = { gold = 2.5 }
     provision_cost = @provisions_cost_infantry_elite
@@ -182,7 +182,7 @@ serelion_paladins = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { prestige = 2000 }
+    buy_cost = { prestige = 1000 }
     low_maintenance_cost = { gold = 1.8 }
     high_maintenance_cost = { gold = 3 }
     provision_cost = @provisions_cost_cavalry_expensive
