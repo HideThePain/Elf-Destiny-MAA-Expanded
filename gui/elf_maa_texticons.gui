@@ -1,9 +1,12 @@
 # Texticons for the submod's custom MAA regiments.
 #
-# One texticon per live MAA whose .dds lives in this submod's
-# gfx/interface/icons/regimenttypes/. Vanilla and parent-mod MAA
-# (direwolf_riders, warband_*, wolf_riders, elk_archers, fey_archers)
-# inherit their texticons from their own mod/game.
+# One texticon per live MAA whose .dds is EXCLUSIVE to this submod.
+# Vanilla and parent-mod MAA inherit their texticons from their own
+# mod/game and so are NOT redeclared here:
+#   - direwolf_riders, warband_ravagers, warband_vanguard, wolf_riders,
+#     elk_archers, fey_archers        (parent / vanilla)
+#   - aeluran_war_magi, aeluran_artillery   (parent; we add the submod-
+#     exclusive aeluran_justiciars below)
 #
 # Future-use orphan assets (kessertine_crimson_eye, blades_of_ismir,
 # abyssal_guardians, knights_of_the_tree, lancers_of_the_honey_field,
@@ -14,29 +17,9 @@
 # MAA definitions get implemented.
 
 texticon = {
-    icon = aeluran_artillery_icon
-    iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/aeluran_artillery.dds"
-        size = { 25 25 }
-        offset = { 0 6 }
-        fontsize = 16
-    }
-}
-
-texticon = {
     icon = aeluran_justiciars_icon
     iconsize = {
         texture = "gfx/interface/icons/regimenttypes/aeluran_justiciars.dds"
-        size = { 25 25 }
-        offset = { 0 6 }
-        fontsize = 16
-    }
-}
-
-texticon = {
-    icon = aeluran_war_magi_icon
-    iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/aeluran_war_magi.dds"
         size = { 25 25 }
         offset = { 0 6 }
         fontsize = 16
