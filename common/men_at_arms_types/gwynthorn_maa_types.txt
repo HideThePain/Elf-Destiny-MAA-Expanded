@@ -76,9 +76,9 @@ gwynthorn_axeguard = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { prestige = 1000 }
-    low_maintenance_cost = { gold = 1.5 }
-    high_maintenance_cost = { gold = 2.5 }
+    buy_cost = { prestige = elf_t4_recruitment_prestige }
+    low_maintenance_cost = { gold = elf_t4_low_maint_gold }
+    high_maintenance_cost = { gold = elf_t4_high_maint_gold }
     provision_cost = @provisions_cost_infantry_expensive
 
     ai_quality = { value = @cultural_spark_maa_extra_ai_score }
@@ -128,9 +128,9 @@ gwynthorn_horse_archers = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { prestige = 1000 }
-    low_maintenance_cost = { gold = 1.8 }
-    high_maintenance_cost = { gold = 3 }
+    buy_cost = { prestige = elf_t4_recruitment_prestige }
+    low_maintenance_cost = { gold = elf_t4_cav_low_maint_gold }
+    high_maintenance_cost = { gold = elf_t4_cav_high_maint_gold }
     provision_cost = @provisions_cost_cavalry_cheap
 
     ai_quality = { value = @cultural_spark_maa_extra_ai_score }
@@ -179,9 +179,9 @@ gwynthorn_noble_protectors = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { prestige = 1000 }
-    low_maintenance_cost = { gold = 1.5 }
-    high_maintenance_cost = { gold = 2.5 }
+    buy_cost = { prestige = elf_t4_recruitment_prestige }
+    low_maintenance_cost = { gold = elf_t4_low_maint_gold }
+    high_maintenance_cost = { gold = elf_t4_high_maint_gold }
     provision_cost = @provisions_cost_infantry_cheap
 
     ai_quality = { value = @cultural_spark_maa_extra_ai_score }

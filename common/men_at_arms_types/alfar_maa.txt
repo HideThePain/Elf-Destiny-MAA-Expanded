@@ -77,9 +77,9 @@ alfar_warriors_of_the_old_ways = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { gold = 250 }
-    low_maintenance_cost = { gold = 1.0 }
-    high_maintenance_cost = { gold = 3.0 }
+    buy_cost = { gold = elf_t3_recruitment_gold }
+    low_maintenance_cost = { gold = elf_t3_low_maint_gold }
+    high_maintenance_cost = { gold = elf_t3_high_maint_gold }
     provision_cost = @provisions_cost_infantry_expensive
 
     ai_quality = { value = @cultural_spark_maa_extra_ai_score }
@@ -127,9 +127,9 @@ alfar_tribal_outriders = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { gold = 350 }
-    low_maintenance_cost = { gold = 1.15 }
-    high_maintenance_cost = { gold = 3.45 }
+    buy_cost = { gold = elf_t3_cav_recruitment_gold }
+    low_maintenance_cost = { gold = elf_t3_cav_low_maint_gold }
+    high_maintenance_cost = { gold = elf_t3_cav_high_maint_gold }
     provision_cost = @provisions_cost_cavalry_cheap
 
     ai_quality = { value = @cultural_spark_maa_extra_ai_score }
@@ -179,9 +179,9 @@ alfar_mountain_archers = {
         flying_units = 0.5
     }
 
-    buy_cost = { gold = 250 }
-    low_maintenance_cost = { gold = 1.0 }
-    high_maintenance_cost = { gold = 3.0 }
+    buy_cost = { gold = elf_t3_recruitment_gold }
+    low_maintenance_cost = { gold = elf_t3_low_maint_gold }
+    high_maintenance_cost = { gold = elf_t3_high_maint_gold }
     provision_cost = @provisions_cost_infantry_cheap
 
     ai_quality = { value = @cultural_spark_maa_extra_ai_score }

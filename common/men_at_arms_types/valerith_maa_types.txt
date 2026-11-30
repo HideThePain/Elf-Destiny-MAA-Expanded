@@ -76,9 +76,9 @@ valerith_rangers = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { prestige = 1000 }
-    low_maintenance_cost = { gold = 1.5 }
-    high_maintenance_cost = { gold = 2.5 }
+    buy_cost = { prestige = elf_t4_recruitment_prestige }
+    low_maintenance_cost = { gold = elf_t4_low_maint_gold }
+    high_maintenance_cost = { gold = elf_t4_high_maint_gold }
     provision_cost = @provisions_cost_special_expensive
 
     ai_quality = { value = @cultural_spark_maa_extra_ai_score }
@@ -124,7 +124,7 @@ valerith_shining_clerics = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { prestige = 1000 }
+    buy_cost = { prestige = elf_t4_recruitment_prestige }
     low_maintenance_cost = { piety = spark_wielder_low_maint_cost }
     high_maintenance_cost = { piety = spark_wielder_high_maint_cost }
     provision_cost = @provisions_cost_infantry_cheap
@@ -172,9 +172,9 @@ valerith_gendarmes = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { prestige = 1000 }
-    low_maintenance_cost = { gold = 1.8 }
-    high_maintenance_cost = { gold = 3 }
+    buy_cost = { prestige = elf_t4_recruitment_prestige }
+    low_maintenance_cost = { gold = elf_t4_cav_low_maint_gold }
+    high_maintenance_cost = { gold = elf_t4_cav_high_maint_gold }
     provision_cost = @provisions_cost_cavalry_bankrupting
 
     ai_quality = { value = @cultural_spark_maa_extra_ai_score }

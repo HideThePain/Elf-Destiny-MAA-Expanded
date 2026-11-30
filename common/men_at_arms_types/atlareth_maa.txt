@@ -71,9 +71,9 @@ atlareth_atlantic_katapeltes = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { gold = 250 }
-    low_maintenance_cost = { gold = 1.0 }
-    high_maintenance_cost = { gold = 3.0 }
+    buy_cost = { gold = elf_t3_recruitment_gold }
+    low_maintenance_cost = { gold = elf_t3_low_maint_gold }
+    high_maintenance_cost = { gold = elf_t3_high_maint_gold }
     provision_cost = @provisions_cost_infantry_expensive
 
     ai_quality = { value = @cultural_spark_maa_extra_ai_score }
@@ -118,9 +118,9 @@ atlareth_atlantic_heavy_crossbowmen = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { gold = 250 }
-    low_maintenance_cost = { gold = 1.0 }
-    high_maintenance_cost = { gold = 3.0 }
+    buy_cost = { gold = elf_t3_recruitment_gold }
+    low_maintenance_cost = { gold = elf_t3_low_maint_gold }
+    high_maintenance_cost = { gold = elf_t3_high_maint_gold }
     provision_cost = @provisions_cost_cavalry_cheap
 
     ai_quality = { value = @cultural_spark_maa_extra_ai_score }
@@ -164,9 +164,9 @@ atlareth_azure_serpent_guard = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { gold = 250 }
-    low_maintenance_cost = { gold = 1.0 }
-    high_maintenance_cost = { gold = 3.0 }
+    buy_cost = { gold = elf_t3_recruitment_gold }
+    low_maintenance_cost = { gold = elf_t3_low_maint_gold }
+    high_maintenance_cost = { gold = elf_t3_high_maint_gold }
     provision_cost = @provisions_cost_infantry_cheap
 
     ai_quality = { value = @cultural_spark_maa_extra_ai_score }
