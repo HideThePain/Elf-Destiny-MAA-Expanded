@@ -11,5 +11,6 @@
  culture_parameter_unlock_maa_deepwood_elven_innovation:0 "This tradition allows this elven [culture|E] to unlock the $innovation_deepwood_elven_maa$ [innovation|E]"
 
  culture_parameter_unlock_maa_tuathan_innovation:0 "This tradition allows this elven [culture|E] to unlock the $innovation_tuathan_maa$ [innovation|E]"
- 
- culture_parameter_unlock_maa_kessertine_innovation:0 "This tradition allows this elven [culture|E] to unlock the $innovation_kessertine_maa$ [innovation|E]"
+ # Dark-elf MAA are gated directly on tradition_the_old_ways_dark (via
+ # the innovation's potential block) rather than a cultural_parameter,
+ # so no culture_parameter_* loc entry is needed here.

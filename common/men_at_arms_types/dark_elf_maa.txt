@@ -1,0 +1,201 @@
+############################################################
+# Elf MAA tiering - keep this block identical across every elf MAA file.
+# Canonical source: common/men_at_arms_types/_elf_tier_constants.info
+# Tune there first, then propagate here.
+############################################################
+
+# control_value - 1.21 Control budget cost per regiment
+@elf_cv_t1 = 2       # Common elf
+@elf_cv_t2 = 4       # Elven Professionalism
+@elf_cv_t3 = 6       # Elf culture unique
+@elf_cv_t4 = 10      # Royal Blood
+@elf_cv_t5 = 16      # Legendary
+@elf_cv_drake = 24   # Honored drakes (god-tier flying)
+
+# T1-T3 gold cost multipliers
+@elf_cost_mult_t1 = 1.5
+@elf_cost_mult_t2 = 1.5
+@elf_cost_mult_t3 = 5
+
+# T4 Royal Blood: prestige recruit, gold maint - uses base + multiplier
+@elf_t4_prestige_base       = 1000
+@elf_t4_low_maint_gold_base  = 1.0
+@elf_t4_high_maint_gold_base = 1.67
+@elf_cost_mult_t4 = 2
+
+# T5 Legendary: piety recruit, piety maint - uses base + multiplier
+@elf_t5_piety_base           = 2000
+@elf_t5_low_maint_piety_base = 2.0
+@elf_t5_high_maint_piety_base= 4.0
+@elf_cost_mult_t5 = 2
+
+# Provision multipliers
+@elf_prov_mult_t1 = 1
+@elf_prov_mult_t2 = 1
+@elf_prov_mult_t3 = 2
+@elf_prov_mult_t4 = 3
+@elf_prov_mult_t5 = 4
+
+############################################################
+# Dark Elf MAA - the dark-elf counterpart to Alfar's "Old Ways" cultural
+# pack. Three units at T3 Cultural Unique, gated via the dark Old Ways
+# tradition (parent mod's tradition_the_old_ways_dark) because that
+# tradition doesn't set a cultural parameter.
+#
+# The original names were Kessertine House units, but that house was
+# never implemented in the parent mod; generic dark-elf names used
+# instead so any dark-elf culture with the tradition can field them.
+############################################################
+
+dark_elf_sworn = {
+    type = heavy_infantry
+    stack = 50
+
+    damage = 120
+    toughness = 40
+    pursuit = 30
+    screen = 20
+
+    control_value = @elf_cv_t3
+    terrain_bonus = {
+        forest = { damage = 10 toughness = 20 pursuit = 10 screen = 10 }
+        taiga = { damage = 10 toughness = 20 pursuit = 10 screen = 10 }
+        jungle = { damage = 10 toughness = 20 pursuit = 10 screen = 10 }
+
+        mountains = { damage = 10 toughness = 10 pursuit = 10 screen = 10 }
+        hills = { damage = 10 toughness = 10 pursuit = 10 screen = 10 }
+        desert_mountains = { damage = 10 toughness = 10 pursuit = 10 screen = 10 }
+    }
+
+    winter_bonus = {
+        normal_winter = { damage = 10 toughness = 10 pursuit = 10 screen = 20 }
+        harsh_winter = { damage = 10 toughness = 10 pursuit = 10 screen = 20 }
+    }
+
+    counters = {
+        heavy_infantry = 1
+        pikemen = 1
+    }
+
+    should_show_when_unavailable = {
+        government_allows = subject_men_at_arms
+        is_any_elf_type = yes
+    }
+
+    access_through_subject = {
+        culture = { has_cultural_tradition = tradition_the_old_ways_dark }
+        is_any_elf_type = yes
+    }
+
+    buy_cost = { gold = 250 }
+    low_maintenance_cost = { gold = 1.0 }
+    high_maintenance_cost = { gold = 3.0 }
+    provision_cost = @provisions_cost_infantry_expensive
+
+    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    icon = dark_elf_sworn
+}
+
+dark_elf_shadow_archers = {
+    type = archers
+    stack = 50
+
+    damage = 225
+    toughness = 22
+    pursuit = 20
+    screen = 10
+
+    control_value = @elf_cv_t3
+    terrain_bonus = {
+        forest = { damage = 20 toughness = 10 pursuit = 10 screen = 15 }
+        taiga = { damage = 20 toughness = 10 pursuit = 10 screen = 15 }
+        jungle = { damage = 20 toughness = 10 pursuit = 10 screen = 15 }
+
+        mountains = { damage = 15 pursuit = 10 screen = 10 }
+        hills = { damage = 15 pursuit = 10 screen = 10 }
+        desert_mountains = { damage = 15 pursuit = 10 screen = 10 }
+    }
+
+    winter_bonus = {
+        normal_winter = { damage = 10 screen = 10 }
+        harsh_winter = { damage = 10 screen = 10 }
+    }
+
+    counters = {
+        skirmishers = 1
+        light_cavalry = 0.5
+        heavy_infantry = 1
+        archer_cavalry = 0.5
+        flying_units = 0.5
+    }
+
+    should_show_when_unavailable = {
+        government_allows = subject_men_at_arms
+        is_any_elf_type = yes
+    }
+
+    access_through_subject = {
+        culture = { has_cultural_tradition = tradition_the_old_ways_dark }
+        is_any_elf_type = yes
+    }
+
+    buy_cost = { gold = 250 }
+    low_maintenance_cost = { gold = 1.0 }
+    high_maintenance_cost = { gold = 3.0 }
+    provision_cost = @provisions_cost_infantry_cheap
+
+    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    icon = dark_elf_shadow_archers
+}
+
+dark_elf_nightriders = {
+    type = heavy_cavalry
+    stack = 25
+
+    damage = 280
+    toughness = 80
+    pursuit = 50
+    screen = 30
+
+    control_value = @elf_cv_t3
+    terrain_bonus = {
+        forest = { damage = 20 pursuit = 10 screen = 10 }
+        taiga = { damage = 20 pursuit = 10 screen = 10 }
+        jungle = { damage = 20 pursuit = 10 screen = 10 }
+
+        plains = { damage = 40 pursuit = 20 screen = 20 }
+        drylands = { damage = 40 pursuit = 20 screen = 20 }
+        steppe = { damage = 40 pursuit = 20 screen = 20 }
+        farmlands = { damage = 40 pursuit = 20 screen = 20 }
+    }
+
+    winter_bonus = {
+        normal_winter = { damage = 10 pursuit = 10 screen = 10 }
+        harsh_winter = { damage = 10 pursuit = 10 screen = 10 }
+    }
+
+    counters = {
+        archers = 1
+        skirmishers = 1
+        light_cavalry = 0.75
+        heavy_infantry = 1
+    }
+
+    should_show_when_unavailable = {
+        government_allows = subject_men_at_arms
+        is_any_elf_type = yes
+    }
+
+    access_through_subject = {
+        culture = { has_cultural_tradition = tradition_the_old_ways_dark }
+        is_any_elf_type = yes
+    }
+
+    buy_cost = { gold = elf_heavy_cavalry_recruitment_cost }
+    low_maintenance_cost = { gold = elf_heavy_cavalry_low_maint_cost }
+    high_maintenance_cost = { gold = elf_heavy_cavalry_high_maint_cost }
+    provision_cost = @provisions_cost_cavalry_expensive
+
+    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    icon = dark_elf_nightriders
+}

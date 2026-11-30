@@ -39,21 +39,22 @@
  gwynthorn_noble_protectors:0 "Noble Infantry"
  gwynthorn_noble_protectors_flavor:0 "#F Heavily armored pikemen drawn from Gwynthorn noble lines, these warriors specialize in holding ground and countering cavalry charges with unwavering resolve."
  
- ### Dark Elves / Superiority Tradition ###
- kessertine_knights:0 "Kessertine Knights"
- kessertine_knights_flavor:0 "#F A terrifying force of elite heavy infantry. These warriors clad in obsidian armor crash into enemy lines with unrelenting fury and precision."
- 
- kessertine_bowmen:0 "Kessertine Bowmen"
- kessertine_bowmen_flavor:0 "#F Masters of ranged warfare, these archers from the dark elven realms deliver precise and deadly volleys while striking fear into their enemies."
- 
- kessertine_lancers:0 "Kessertine Lancers"
- kessertine_lancers_flavor:0 "#F Powerful shock cavalry bred for devastation on the plains. Their vicious lances and cruel tactics make them feared even among allies."
+ ### Dark Elves / Old Ways (Dark) Tradition ###
+ dark_elf_sworn:0 "Shadow-Sworn"
+ dark_elf_sworn_flavor:0 "#F Elite heavy infantry clad in obsidian plate and bound by dark oath. The Shadow-Sworn crash into enemy lines with cold precision, their discipline earned through rites few outsiders survive."
 
+ dark_elf_shadow_archers:0 "Shadow Archers"
+ dark_elf_shadow_archers_flavor:0 "#F Masters of ranged warfare drawn from the dark elven realms, delivering precise and deadly volleys from the tree-line. Each arrow finds its mark before the foe knows an archer was ever there."
+
+ dark_elf_nightriders:0 "Nightriders"
+ dark_elf_nightriders_flavor:0 "#F Shock cavalry bred for devastation on open ground. The Nightriders strike from the dusk with vicious lances and cruel tactics, feared even by those who fight alongside them."
+
+ # Placeholder - no MAA template implemented yet.
  kessertine_crimson_eye:0 "Kessertine Crimson Eye"
  kessertine_crimson_eye_flavor:0 "#F Kessertine Crimson Eye"
 
  aeluran_justiciars:0 "Aeluran Justiciars"
- aeluran_justiciars_flavor:0 "#F Aeluran Justiciars"
+ aeluran_justiciars_flavor:0 "#F The enforcement arm of the Aeluran weavers. Where the war-magi burn and the artillery shatters, the Justiciars endure: heavy spark-bearers who anchor the line and break heretics beneath wards of binding light."
  
  ### (Commented-out Examples) ###
  # the_black_riders:0 "The Black Riders"

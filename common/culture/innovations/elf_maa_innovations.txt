@@ -100,19 +100,24 @@ innovation_astrion_maa = {
 	flag = global_maa
 }
 
-innovation_kessertine_maa = {
+innovation_dark_elf_maa = {
 	group = culture_group_regional
 	culture_era = culture_era_tribal
 	icon = "gfx/interface/icons/culture_innovations/innovation_elven_adaptability.dds"
 
+	# Dark-elf cultural MAA pack: parallel to the light cultures' *_maa innovations,
+	# but gated on the dark Old Ways tradition rather than a cultural parameter
+	# because the parent mod's tradition_the_old_ways_dark doesn't set one.
+	# Renamed from innovation_kessertine_maa; Kessertine was a never-implemented
+	# house, so the units use generic dark-elf names available to any dark-elf
+	# culture with the tradition.
 	potential = {
-		always = no
+		has_cultural_tradition = tradition_the_old_ways_dark
 	}
 
-	unlock_maa = kessertine_bowmen
-	unlock_maa = kessertine_knights
-	unlock_maa = kessertine_lancers
-	unlock_maa = kessertine_crimson_eye
+	unlock_maa = dark_elf_sworn
+	unlock_maa = dark_elf_shadow_archers
+	unlock_maa = dark_elf_nightriders
 
 	flag = global_maa
 }
