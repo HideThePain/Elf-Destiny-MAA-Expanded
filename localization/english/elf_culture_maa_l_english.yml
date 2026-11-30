@@ -1,6 +1,6 @@
 ﻿l_english:
 
- ### Atlareth ###  
+ ### Atlareth (fielded by Lormelis culture) ###
  atlareth_atlantic_katapeltes:0 "Katapeltes"
  atlareth_atlantic_katapeltes_flavor:0 "#F Elite heavy infantry trained to shatter enemy formations. Armed with mace and sword, the Katapeltes embody Atlareth discipline, advancing like tidal waves that break upon the shores of war."
 
@@ -10,7 +10,7 @@
  atlareth_azure_serpent_guard:0 "Azure Serpent Guard"
  atlareth_azure_serpent_guard_flavor:0 "#F Clad in azure armor and bearing the mark of the sea-serpent, these guardians are sworn protectors of Atlareth’s nobility. Their presence is as commanding as the leviathans of the deep, and their spears strike with swift, serpentine grace."
 
- ### Álfar ###
+ ### Álfar (fielded by Daelurin culture) ###
  alfar_warriors_of_the_old_ways:0 "Warriors of the Old Ways"
  alfar_warriors_of_the_old_ways_flavor:0 "#F Towering elites born of shadowed mountains and ancient rituals. Their discipline and strength make them a terror on any battlefield."
 
@@ -20,7 +20,7 @@
  alfar_mountain_archers:0 "Mountain Archers"
  alfar_mountain_archers_flavor:0 "#F Masters of the peaks, these archers rain death from above with unerring precision. Their bows sing across the mountain winds, striking foes long before they can draw near."
 
- ### Gwynthorn Elves ###
+ ### Tuatha (fielded by Gwynthorn culture) ###
  tuathan_seelie_warriors:0 "Seelie Warriors"
  tuathan_seelie_warriors_flavor:0 "#F Clad in radiant armor forged with fae enchantments, the Seelie Warriors march as living embodiments of noble grace. Their shining blades cut through shadow and steel alike, carrying the will of the Seelie Courts onto the battlefield."
  
@@ -30,7 +30,7 @@
  tuathan_seelie_archers:0 "Seelie Archers"
  tuathan_seelie_archers_flavor:0 "#F Elite bowmasters of the Seelie host, these archers fire spark-tipped arrows from their enchanted bows. Their volleys rain down with the brilliance of starlight, piercing armor and spirit alike with unerring precision."
  
- ### Deepwood ###
+ ### Deepwood (fielded by Valerith culture) ###
  deepwood_elven_caretakers:0 "Caretakers"
  deepwood_elven_caretakers_flavor:0 "#F Silent wardens of the deep forest, the Caretakers strike unseen from the shadows. Masters of ambush and stealth, their arrows find hearts long before their enemies sense danger."
  
@@ -40,7 +40,7 @@
  deepwood_elven_hornets:0 "Hornets"
  deepwood_elven_hornets_flavor:0 "#F Like a swarm descending from the trees, the Hornets strike with sudden and merciless fury. Their long spears pierce through armor and formations alike, pinning enemies in place for the kill."
  
- ### Astrion ###
+ ### Astrion (fielded by Thundarael culture) ###
  astrion_exalted_bear_riders:0 "Exalted Bear Riders"
  astrion_exalted_bear_riders_flavor:0 "#F Mounted upon colossal war-bears clad in enchanted barding, the Exalted Bear Riders are the pride of Astrion’s might. Their thundering charge crushes infantry lines, while their sheer presence spreads terror through enemy ranks."
 
@@ -50,7 +50,7 @@
  astrion_heavy_halberdiers:0 "Heavy Halberdiers"
  astrion_heavy_halberdiers_flavor:0 "#F Disciplined formations of Astrion heavy infantry wield halberds of masterwork steel. Capable of cutting down cavalry and holding ground with unwavering resolve, they embody the perfect blend of craftsmanship, strength, and elven discipline."
 
- ### Romaviri ###
+ ### Romaviri (fielded by Serelion culture) ###
  romaviri_steel_archers:0 "Steel Archers"
  romaviri_steel_archers_flavor:0 "#F Disciplined and relentless, the Steel Archers wield composite bows reinforced with elven craftsmanship. Their volleys form a wall of steel-tipped death, breaking enemy ranks before the clash of blades."
  

@@ -1,4 +1,59 @@
-﻿texticon = {
+# Texticons for the submod's custom MAA regiments.
+#
+# One texticon per live MAA whose .dds lives in this submod's
+# gfx/interface/icons/regimenttypes/. Vanilla and parent-mod MAA
+# (direwolf_riders, warband_*, wolf_riders, elk_archers, fey_archers)
+# inherit their texticons from their own mod/game.
+#
+# Future-use orphan assets (kessertine_crimson_eye, blades_of_ismir,
+# abyssal_guardians, knights_of_the_tree, lancers_of_the_honey_field,
+# lords_of_the_steelbow, guardians_of_the_white_tree, the_black_riders,
+# elven_shieldguard, ancients_of_the_forest, basilisk_enchantress,
+# fendaer_wolf_champions, phoenix_magi, unicorn_maidens, aireheru,
+# erequingatur) are intentionally omitted; wire them up when their
+# MAA definitions get implemented.
+
+texticon = {
+    icon = aeluran_artillery_icon
+    iconsize = {
+        texture = "gfx/interface/icons/regimenttypes/aeluran_artillery.dds"
+        size = { 25 25 }
+        offset = { 0 6 }
+        fontsize = 16
+    }
+}
+
+texticon = {
+    icon = aeluran_justiciars_icon
+    iconsize = {
+        texture = "gfx/interface/icons/regimenttypes/aeluran_justiciars.dds"
+        size = { 25 25 }
+        offset = { 0 6 }
+        fontsize = 16
+    }
+}
+
+texticon = {
+    icon = aeluran_war_magi_icon
+    iconsize = {
+        texture = "gfx/interface/icons/regimenttypes/aeluran_war_magi.dds"
+        size = { 25 25 }
+        offset = { 0 6 }
+        fontsize = 16
+    }
+}
+
+texticon = {
+    icon = alfar_mountain_archers_icon
+    iconsize = {
+        texture = "gfx/interface/icons/regimenttypes/alfar_mountain_archers.dds"
+        size = { 25 25 }
+        offset = { 0 6 }
+        fontsize = 16
+    }
+}
+
+texticon = {
     icon = alfar_tribal_outriders_icon
     iconsize = {
         texture = "gfx/interface/icons/regimenttypes/alfar_tribal_outriders.dds"
@@ -12,6 +67,36 @@ texticon = {
     icon = alfar_warriors_of_the_old_ways_icon
     iconsize = {
         texture = "gfx/interface/icons/regimenttypes/alfar_warriors_of_the_old_ways.dds"
+        size = { 25 25 }
+        offset = { 0 6 }
+        fontsize = 16
+    }
+}
+
+texticon = {
+    icon = astrion_enchanted_crossbowmen_icon
+    iconsize = {
+        texture = "gfx/interface/icons/regimenttypes/astrion_enchanted_crossbowmen.dds"
+        size = { 25 25 }
+        offset = { 0 6 }
+        fontsize = 16
+    }
+}
+
+texticon = {
+    icon = astrion_exalted_bear_riders_icon
+    iconsize = {
+        texture = "gfx/interface/icons/regimenttypes/astrion_exalted_bear_riders.dds"
+        size = { 25 25 }
+        offset = { 0 6 }
+        fontsize = 16
+    }
+}
+
+texticon = {
+    icon = astrion_heavy_halberdiers_icon
+    iconsize = {
+        texture = "gfx/interface/icons/regimenttypes/astrion_heavy_halberdiers.dds"
         size = { 25 25 }
         offset = { 0 6 }
         fontsize = 16
@@ -47,19 +132,11 @@ texticon = {
         fontsize = 16
     }
 }
+
 texticon = {
-    icon = blades_of_ismir
+    icon = crescentglade_knights_icon
     iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/blades_of_ismir.dds"
-        size = { 25 25 }
-        offset = { 0 6 }
-        fontsize = 16
-    }
-}
-texticon = {
-    icon = serelion_paladins_icon
-    iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/serelion_paladins.dds"
+        texture = "gfx/interface/icons/regimenttypes/crescentglade_knights.dds"
         size = { 25 25 }
         offset = { 0 6 }
         fontsize = 16
@@ -77,9 +154,49 @@ texticon = {
 }
 
 texticon = {
+    icon = daelurin_whitevale_warriors_icon
+    iconsize = {
+        texture = "gfx/interface/icons/regimenttypes/daelurin_whitevale_warriors.dds"
+        size = { 25 25 }
+        offset = { 0 6 }
+        fontsize = 16
+    }
+}
+
+texticon = {
     icon = daelurin_wolf_riders_icon
     iconsize = {
         texture = "gfx/interface/icons/regimenttypes/daelurin_wolf_riders.dds"
+        size = { 25 25 }
+        offset = { 0 6 }
+        fontsize = 16
+    }
+}
+
+texticon = {
+    icon = dark_elf_nightriders_icon
+    iconsize = {
+        texture = "gfx/interface/icons/regimenttypes/dark_elf_nightriders.dds"
+        size = { 25 25 }
+        offset = { 0 6 }
+        fontsize = 16
+    }
+}
+
+texticon = {
+    icon = dark_elf_shadow_archers_icon
+    iconsize = {
+        texture = "gfx/interface/icons/regimenttypes/dark_elf_shadow_archers.dds"
+        size = { 25 25 }
+        offset = { 0 6 }
+        fontsize = 16
+    }
+}
+
+texticon = {
+    icon = dark_elf_sworn_icon
+    iconsize = {
+        texture = "gfx/interface/icons/regimenttypes/dark_elf_sworn.dds"
         size = { 25 25 }
         offset = { 0 6 }
         fontsize = 16
@@ -127,9 +244,19 @@ texticon = {
 }
 
 texticon = {
-    icon = elven_shieldguard_icon
+    icon = elven_bear_riders_icon
     iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/elven_shieldguard.dds"
+        texture = "gfx/interface/icons/regimenttypes/elven_bear_riders.dds"
+        size = { 25 25 }
+        offset = { 0 6 }
+        fontsize = 16
+    }
+}
+
+texticon = {
+    icon = elven_spearguard_icon
+    iconsize = {
+        texture = "gfx/interface/icons/regimenttypes/elven_spearguard.dds"
         size = { 25 25 }
         offset = { 0 6 }
         fontsize = 16
@@ -147,9 +274,9 @@ texticon = {
 }
 
 texticon = {
-    icon = elven_bear_riders_icon
+    icon = feywind_cavaliers_icon
     iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/elven_bear_riders.dds"
+        texture = "gfx/interface/icons/regimenttypes/feywind_cavaliers.dds"
         size = { 25 25 }
         offset = { 0 6 }
         fontsize = 16
@@ -167,9 +294,9 @@ texticon = {
 }
 
 texticon = {
-    icon = guardians_of_the_white_tree_icon
+    icon = gwynthorn_axeguard_icon
     iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/guardians_of_the_white_tree.dds"
+        texture = "gfx/interface/icons/regimenttypes/gwynthorn_axeguard.dds"
         size = { 25 25 }
         offset = { 0 6 }
         fontsize = 16
@@ -197,16 +324,6 @@ texticon = {
 }
 
 texticon = {
-    icon = gwynthorn_warriors_icon
-    iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/gwynthorn_warriors.dds"
-        size = { 25 25 }
-        offset = { 0 6 }
-        fontsize = 16
-    }
-}
-
-texticon = {
     icon = highguard_icon
     iconsize = {
         texture = "gfx/interface/icons/regimenttypes/highguard.dds"
@@ -227,50 +344,29 @@ texticon = {
 }
 
 texticon = {
-    icon = thundarael_winged_warriors_icon
-    iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/thundarael_winged_warriors.dds"
-        size = { 25 25 }
-        offset = { 0 6 }
-        fontsize = 16
-    }
-} 
-
-texticon = {
-    icon = knights_of_the_tree_icon
-    iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/knights_of_the_tree.dds"
-        size = { 25 25 }
-        offset = { 0 6 }
-        fontsize = 16
-    }
-}
-
-texticon = {
-    icon = lancers_of_the_honey_field_icon
-    iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/lancers_of_the_honey_field.dds"
-        size = { 25 25 }
-        offset = { 0 6 }
-        fontsize = 16
-    }
-}
-
-
-texticon = {
-    icon = lords_of_the_steelbow_icon
-    iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/lords_of_the_steelbow.dds"
-        size = { 25 25 }
-        offset = { 0 6 }
-        fontsize = 16
-    }
-}
-
-texticon = {
     icon = lormelis_atlantean_leviathans_icon
     iconsize = {
         texture = "gfx/interface/icons/regimenttypes/lormelis_atlantean_leviathans.dds"
+        size = { 25 25 }
+        offset = { 0 6 }
+        fontsize = 16
+    }
+}
+
+texticon = {
+    icon = lormelis_magic_knights_icon
+    iconsize = {
+        texture = "gfx/interface/icons/regimenttypes/lormelis_magic_knights.dds"
+        size = { 25 25 }
+        offset = { 0 6 }
+        fontsize = 16
+    }
+}
+
+texticon = {
+    icon = lormelis_serpent_archers_icon
+    iconsize = {
+        texture = "gfx/interface/icons/regimenttypes/lormelis_serpent_archers.dds"
         size = { 25 25 }
         offset = { 0 6 }
         fontsize = 16
@@ -298,40 +394,9 @@ texticon = {
 }
 
 texticon = {
-    icon = archers_of_the_lormelis_icon
+    icon = romaviri_palatini_icon
     iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/archers_of_the_lormelis.dds"
-        size = { 25 25 }
-        offset = { 0 6 }
-        fontsize = 16
-    }
-}
-
-texticon = {
-    icon = lormelis_magic_knights_icon
-    iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/lormelis_magic_knights.dds"
-        size = { 25 25 }
-        offset = { 0 6 }
-        fontsize = 16
-    }
-}
-
-texticon = {
-    icon = serelion_swordmasters_icon
-    iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/serelion_swordmasters.dds"
-        size = { 25 25 }
-        offset = { 0 6 }
-        fontsize = 16
-    }
-}
-
-
-texticon = {
-    icon = romaviri_palatines_icon
-    iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/romaviri_palatines.dds"
+        texture = "gfx/interface/icons/regimenttypes/romaviri_palatini.dds"
         size = { 25 25 }
         offset = { 0 6 }
         fontsize = 16
@@ -349,9 +414,9 @@ texticon = {
 }
 
 texticon = {
-    icon = romaviri_turms_icon
+    icon = romaviri_turmae_icon
     iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/romaviri_turms.dds"
+        texture = "gfx/interface/icons/regimenttypes/romaviri_turmae.dds"
         size = { 25 25 }
         offset = { 0 6 }
         fontsize = 16
@@ -367,10 +432,11 @@ texticon = {
         fontsize = 16
     }
 }
+
 texticon = {
-    icon = the_black_riders_icon
+    icon = serelion_paladins_icon
     iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/the_black_riders.dds"
+        texture = "gfx/interface/icons/regimenttypes/serelion_paladins.dds"
         size = { 25 25 }
         offset = { 0 6 }
         fontsize = 16
@@ -378,38 +444,9 @@ texticon = {
 }
 
 texticon = {
-    icon = kessertine_bowmen_icon
+    icon = serelion_swordmasters_icon
     iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/kessertine_bowmen.dds"
-        size = { 25 25 }
-        offset = { 0 6 }
-        fontsize = 16
-    }
-}
-
-texticon = {
-    icon = kessertine_crimson_eye_icon
-    iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/kessertine_crimson_eye.dds"
-        size = { 25 25 }
-        offset = { 0 6 }
-        fontsize = 16
-    }
-}
-
-texticon = {
-    icon = kessertine_knights_icon
-    iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/kessertine_knights.dds"
-        size = { 25 25 }
-        offset = { 0 6 }
-        fontsize = 16
-    }
-}
-texticon = {
-    icon = kessertine_lancers_icon
-    iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/kessertine_lancers.dds"
+        texture = "gfx/interface/icons/regimenttypes/serelion_swordmasters.dds"
         size = { 25 25 }
         offset = { 0 6 }
         fontsize = 16
@@ -436,12 +473,10 @@ texticon = {
     }
 }
 
-
-
 texticon = {
-    icon = tuathan_seelie_archers_icon
+    icon = thundarael_winged_warriors_icon
     iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/tuathan_seelie_archers.dds"
+        texture = "gfx/interface/icons/regimenttypes/thundarael_winged_warriors.dds"
         size = { 25 25 }
         offset = { 0 6 }
         fontsize = 16
@@ -449,9 +484,9 @@ texticon = {
 }
 
 texticon = {
-    icon = romaviri_palatines_icon
+    icon = tuathan_seelie_archers_icon
     iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/romaviri_palatines.dds"
+        texture = "gfx/interface/icons/regimenttypes/tuathan_seelie_archers.dds"
         size = { 25 25 }
         offset = { 0 6 }
         fontsize = 16
@@ -502,56 +537,6 @@ texticon = {
     icon = valerith_shining_clerics_icon
     iconsize = {
         texture = "gfx/interface/icons/regimenttypes/valerith_shining_clerics.dds"
-        size = { 25 25 }
-        offset = { 0 6 }
-        fontsize = 16
-    }
-}
-
-texticon = {
-    icon = daelurin_whitevale_warriors_icon
-    iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/daelurin_whitevale_warriors.dds"
-        size = { 25 25 }
-        offset = { 0 6 }
-        fontsize = 16
-    }
-}
-
-texticon = {
-    icon = alfar_mountain_archers_icon
-    iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/alfar_mountain_archers.dds"
-        size = { 25 25 }
-        offset = { 0 6 }
-        fontsize = 16
-    }
-}
-
-texticon = {
-    icon = astrion_enchanted_crossbowmen_icon
-    iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/astrion_enchanted_crossbowmen.dds"
-        size = { 25 25 }
-        offset = { 0 6 }
-        fontsize = 16
-    }
-}
-
-texticon = {
-    icon = astrion_exalted_bear_riders_icon
-    iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/astrion_exalted_bear_riders.dds"
-        size = { 25 25 }
-        offset = { 0 6 }
-        fontsize = 16
-    }
-}
-
-texticon = {
-    icon = astrion_heavy_halberdiers_icon
-    iconsize = {
-        texture = "gfx/interface/icons/regimenttypes/astrion_heavy_halberdiers.dds"
         size = { 25 25 }
         offset = { 0 6 }
         fontsize = 16
