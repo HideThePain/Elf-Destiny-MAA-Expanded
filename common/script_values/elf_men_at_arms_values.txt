@@ -3,33 +3,63 @@
 # =============================================================================
 # C3.5 TIER FRAMEWORK
 # =============================================================================
-# One place to tune every cultural / royal-blood MAA cost. Each tier ships as
-# a triple (recruit / low_maint / high_maint) that MAA files reference by
-# their named script_value at the bottom of this file.
+# One place to tune every tiered elf MAA cost. Each tier ships as a triple
+# (recruit / low_maint / high_maint) that MAA files reference by its named
+# script_value at the bottom of this file.
 #
-# Current tuning (B4 Option 3, pushed in commit 5473c7f):
-#   T3 Cultural infantry/archers: 250 gold recruit, 1.0 / 3.0 gold maint
-#   T3 Cultural light cavalry:    350 gold recruit, 1.15 / 3.45 gold maint
-#   T4 Royal Blood (foot):        1000 prestige recruit, 1.5 / 2.5 gold maint
-#   T4 Royal Blood (heavy cav):   1000 prestige recruit, 1.8 / 3.0 gold maint
-#   T4 Royal Blood (spark):       1000 prestige recruit, spark_wielder_* piety
+# Tier map (post-C3.5):
+#   T1 Common Elf             (CV 2)  - gold, inherits generic elf_* shapes
+#   T1 light cavalry          (CV 2)  - gold,  elf_t1_light_cav_*
+#   T2 Elven Professionalism  (CV 4)  - gold,  elf_t2_* (standard foot)
+#   T2 elite foot             (CV 4)  - gold,  elf_t2_elite_*
+#   T2 heavy specialist cav   (CV 4)  - gold,  elf_t2_heavy_cav_*
+#   T3 Culture Unique         (CV 6)  - gold,  elf_t3_* / elf_t3_cav_*
+#   T4 Royal Blood            (CV 10) - prestige recruit, gold maint,
+#                                       elf_t4_* (foot/spark) / elf_t4_cav_*
+#   T5 Legendary              (CV 16) - piety, hardcoded inside commented
+#                                       templates until art ships.
 #
 # To rebalance a whole tier at once, edit the base below and every MAA in
 # that tier rebalances in one sweep.
 # =============================================================================
 
+# T1 light cavalry (feywind_cavaliers)
+@elf_t1_light_cav_recruitment_gold = 120
+@elf_t1_light_cav_low_maint_gold   = 0.47
+@elf_t1_light_cav_high_maint_gold  = 1.41
+
+# T2 Elven Professionalism standard foot (spearguard, swordguard, highguard)
+@elf_t2_recruitment_gold      = 120
+@elf_t2_low_maint_gold        = 0.5
+@elf_t2_high_maint_gold       = 1.5
+
+# T2 Elven Professionalism elite foot (crescentglade_knights)
+@elf_t2_elite_recruitment_gold = 160
+@elf_t2_elite_low_maint_gold   = 0.55
+@elf_t2_elite_high_maint_gold  = 1.65
+
+# T2 Elven Professionalism heavy specialist cav / flying
+# Covers elven_bear_riders + griffin_knights (CV t3 flying but shares this cost shape).
+@elf_t2_heavy_cav_recruitment_gold = 400
+@elf_t2_heavy_cav_low_maint_gold   = 1.0
+@elf_t2_heavy_cav_high_maint_gold  = 3.0
+
+# T3 Culture Unique (infantry/archers)
 @elf_t3_recruitment_gold      = 250
 @elf_t3_low_maint_gold        = 1.0
 @elf_t3_high_maint_gold       = 3.0
 
+# T3 Culture Unique light cavalry (alfar_tribal_outriders)
 @elf_t3_cav_recruitment_gold  = 350
 @elf_t3_cav_low_maint_gold    = 1.15
 @elf_t3_cav_high_maint_gold   = 3.45
 
+# T4 Royal Blood (all)
 @elf_t4_recruitment_prestige  = 1000
-@elf_t4_low_maint_gold        = 1.5
+@elf_t4_low_maint_gold        = 1.5   # foot / spark
 @elf_t4_high_maint_gold       = 2.5
 
+# T4 Royal Blood heavy cavalry / flying / elephant
 @elf_t4_cav_low_maint_gold    = 1.8
 @elf_t4_cav_high_maint_gold   = 3.0
 
@@ -73,6 +103,22 @@
 # EXPORTED NAMED SCRIPT VALUES (what the MAA files reference)
 # =============================================================================
 # C3.5 tier triples:
+elf_t1_light_cav_recruitment_gold = @[elf_t1_light_cav_recruitment_gold]
+elf_t1_light_cav_low_maint_gold   = @[elf_t1_light_cav_low_maint_gold]
+elf_t1_light_cav_high_maint_gold  = @[elf_t1_light_cav_high_maint_gold]
+
+elf_t2_recruitment_gold       = @[elf_t2_recruitment_gold]
+elf_t2_low_maint_gold         = @[elf_t2_low_maint_gold]
+elf_t2_high_maint_gold        = @[elf_t2_high_maint_gold]
+
+elf_t2_elite_recruitment_gold = @[elf_t2_elite_recruitment_gold]
+elf_t2_elite_low_maint_gold   = @[elf_t2_elite_low_maint_gold]
+elf_t2_elite_high_maint_gold  = @[elf_t2_elite_high_maint_gold]
+
+elf_t2_heavy_cav_recruitment_gold = @[elf_t2_heavy_cav_recruitment_gold]
+elf_t2_heavy_cav_low_maint_gold   = @[elf_t2_heavy_cav_low_maint_gold]
+elf_t2_heavy_cav_high_maint_gold  = @[elf_t2_heavy_cav_high_maint_gold]
+
 elf_t3_recruitment_gold     = @[elf_t3_recruitment_gold]
 elf_t3_low_maint_gold       = @[elf_t3_low_maint_gold]
 elf_t3_high_maint_gold      = @[elf_t3_high_maint_gold]

@@ -99,9 +99,9 @@ elven_spearguard = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { gold = 110 }
-    low_maintenance_cost = { gold = 0.48 }
-    high_maintenance_cost = { gold = 1.44 }
+    buy_cost = { gold = elf_t2_recruitment_gold }
+    low_maintenance_cost = { gold = elf_t2_low_maint_gold }
+    high_maintenance_cost = { gold = elf_t2_high_maint_gold }
     provision_cost = @provisions_cost_infantry_moderate
 
     ai_quality = { value = culture_ai_weight_pikemen }
@@ -145,9 +145,9 @@ elven_swordguard = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { gold = 115 }
-    low_maintenance_cost = { gold = 0.49 }
-    high_maintenance_cost = { gold = 1.47 }
+    buy_cost = { gold = elf_t2_recruitment_gold }
+    low_maintenance_cost = { gold = elf_t2_low_maint_gold }
+    high_maintenance_cost = { gold = elf_t2_high_maint_gold }
     provision_cost = @provisions_cost_infantry_cheap
 
     ai_quality = { value = culture_ai_weight_skirmishers }
@@ -194,9 +194,9 @@ highguard = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { gold = 120 }
-    low_maintenance_cost = { gold = 0.5 }
-    high_maintenance_cost = { gold = 1.5 }
+    buy_cost = { gold = elf_t2_recruitment_gold }
+    low_maintenance_cost = { gold = elf_t2_low_maint_gold }
+    high_maintenance_cost = { gold = elf_t2_high_maint_gold }
     provision_cost = @provisions_cost_infantry_bankrupting
 
     ai_quality = { value = culture_ai_weight_heavy_infantry }
@@ -248,9 +248,9 @@ elven_bear_riders = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { gold = 400 }
-    low_maintenance_cost = { gold = 1 }
-    high_maintenance_cost = { gold = 3 }
+    buy_cost = { gold = elf_t2_heavy_cav_recruitment_gold }
+    low_maintenance_cost = { gold = elf_t2_heavy_cav_low_maint_gold }
+    high_maintenance_cost = { gold = elf_t2_heavy_cav_high_maint_gold }
     provision_cost = @provisions_cost_cavalry_expensive
 
     ai_quality = { value = culture_ai_weight_heavy_cavalry }
@@ -307,9 +307,9 @@ griffin_knights = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { gold = 420 }
-    low_maintenance_cost = { gold = 1 }
-    high_maintenance_cost = { gold = 3 }
+    buy_cost = { gold = elf_t2_heavy_cav_recruitment_gold }
+    low_maintenance_cost = { gold = elf_t2_heavy_cav_low_maint_gold }
+    high_maintenance_cost = { gold = elf_t2_heavy_cav_high_maint_gold }
     provision_cost = @provisions_cost_cavalry_expensive
 
     ai_quality = { value = culture_ai_weight_heavy_cavalry }
@@ -424,9 +424,9 @@ crescentglade_knights = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { gold = 160 }
-    low_maintenance_cost = { gold = 0.55 }
-    high_maintenance_cost = { gold = 1.65 }
+    buy_cost = { gold = elf_t2_elite_recruitment_gold }
+    low_maintenance_cost = { gold = elf_t2_elite_low_maint_gold }
+    high_maintenance_cost = { gold = elf_t2_elite_high_maint_gold }
     provision_cost = @provisions_cost_cavalry_expensive
 
     ai_quality = { value = culture_ai_weight_archer_cavalry }

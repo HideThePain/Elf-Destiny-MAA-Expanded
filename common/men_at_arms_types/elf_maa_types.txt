@@ -443,9 +443,9 @@ feywind_cavaliers = {
         is_any_elf_type = yes
     }
 
-    buy_cost = { gold = 120 }
-    low_maintenance_cost = { gold = 0.47 }
-    high_maintenance_cost = { gold = 1.41 }
+    buy_cost = { gold = elf_t1_light_cav_recruitment_gold }
+    low_maintenance_cost = { gold = elf_t1_light_cav_low_maint_gold }
+    high_maintenance_cost = { gold = elf_t1_light_cav_high_maint_gold }
     provision_cost = @provisions_cost_cavalry_expensive
 
     ai_quality = { value = culture_ai_weight_elephant_cavalry }
