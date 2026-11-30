@@ -5,6 +5,12 @@
 # in addition to our discover_innovation line, or dark elves would lose
 # their elven adaptability + vanilla early innovations at game start.
 
+# Grant the cultural MAA pack from the earliest possible date so bookmarks
+# before 867 (e.g. 1 AD scenarios) already have access to these units.
+1.1.1 = {
+	discover_innovation = innovation_dark_elf_maa
+}
+
 867.1.1 = {
 	discover_innovation = innovation_barracks
 	discover_innovation = innovation_mustering_grounds
@@ -17,8 +23,6 @@
 	discover_innovation = innovation_longboats
 	discover_innovation = innovation_elven_adaptability
 	discover_innovation = innovation_all_things
-	# Dark-elf cultural MAA pack (submod addition)
-	discover_innovation = innovation_dark_elf_maa
 }
 
 950.1.1 = {
