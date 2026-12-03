@@ -82,7 +82,11 @@ astrion_exalted_bear_riders = {
     high_maintenance_cost = { gold = elf_t4_cav_high_maint_gold }
     provision_cost = @provisions_cost_cavalry_expensive
 
-    ai_quality = { value = culture_ai_weight_heavy_cavalry }
+    ai_quality = {
+        value = culture_ai_weight_heavy_cavalry
+        add = counter_synergy_ai_weight_heavy_cavalry
+        add = elf_ai_tier_t4
+    }
     icon = astrion_exalted_bear_riders
 }
 
@@ -130,7 +134,11 @@ astrion_enchanted_crossbowmen = {
     high_maintenance_cost = { gold = elf_t3_high_maint_gold }
     provision_cost = @provisions_cost_infantry_expensive
 
-    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    ai_quality = {
+        value = culture_ai_weight_crossbowmen
+        add = counter_synergy_ai_weight_crossbowmen
+        add = elf_ai_tier_t3
+    }
     icon = astrion_enchanted_crossbowmen
 }
 
@@ -177,6 +185,10 @@ astrion_heavy_halberdiers = {
     high_maintenance_cost = { gold = elf_t3_high_maint_gold }
     provision_cost = @provisions_cost_infantry_expensive
 
-    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    ai_quality = {
+        value = culture_ai_weight_pikemen
+        add = counter_synergy_ai_weight_pikemen
+        add = elf_ai_tier_t3
+    }
     icon = astrion_heavy_halberdiers
 }

@@ -52,6 +52,8 @@ camel_rider = {
         culture ?= { has_innovation = innovation_war_camels }
         NOT = {
             OR = {
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -116,6 +118,8 @@ war_elephant = {
         }
         NOT = {
             OR = {
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }

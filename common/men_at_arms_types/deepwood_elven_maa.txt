@@ -75,7 +75,11 @@ deepwood_elven_caretakers = {
     high_maintenance_cost = { gold = elf_t3_high_maint_gold }
     provision_cost = @provisions_cost_infantry_expensive
 
-    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    ai_quality = {
+        value = culture_ai_weight_archers
+        add = counter_synergy_ai_weight_archers
+        add = elf_ai_tier_t3
+    }
     icon = deepwood_elven_caretakers
 }
 
@@ -122,7 +126,9 @@ deepwood_elven_solar_dancers = {
 	high_maintenance_cost = { piety = spark_wielder_high_maint_cost }
     provision_cost = @provisions_cost_cavalry_cheap
 
-    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    ai_quality = {
+        value = elf_ai_tier_spark
+    }
     icon = deepwood_elven_solar_dancers
 }
 
@@ -163,6 +169,10 @@ deepwood_elven_hornets = {
     high_maintenance_cost = { gold = elf_t3_high_maint_gold }
     provision_cost = @provisions_cost_infantry_cheap
 
-    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    ai_quality = {
+        value = culture_ai_weight_pikemen
+        add = counter_synergy_ai_weight_pikemen
+        add = elf_ai_tier_t3
+    }
     icon = deepwood_elven_hornets
 }

@@ -77,7 +77,11 @@ romaviri_palatini = {
     high_maintenance_cost = { gold = elf_t3_high_maint_gold }
     provision_cost = @provisions_cost_infantry_expensive
 
-    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    ai_quality = {
+        value = culture_ai_weight_heavy_infantry
+        add = counter_synergy_ai_weight_heavy_infantry
+        add = elf_ai_tier_t3
+    }
     icon = romaviri_palatini
 }
 
@@ -123,7 +127,11 @@ romaviri_turmae = {
     high_maintenance_cost = { gold = elf_horse_archers_high_maint_cost }
     provision_cost = @provisions_cost_cavalry_cheap
 
-    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    ai_quality = {
+        value = culture_ai_weight_archer_cavalry
+        add = counter_synergy_ai_weight_archer_cavalry
+        add = elf_ai_tier_t3
+    }
     icon = romaviri_turmae
 }
 
@@ -171,6 +179,10 @@ romaviri_steel_archers = {
     high_maintenance_cost = { gold = elf_t3_high_maint_gold }
     provision_cost = @provisions_cost_special_expensive
 
-    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    ai_quality = {
+        value = culture_ai_weight_archers
+        add = counter_synergy_ai_weight_archers
+        add = elf_ai_tier_t3
+    }
     icon = romaviri_steel_archers
 }

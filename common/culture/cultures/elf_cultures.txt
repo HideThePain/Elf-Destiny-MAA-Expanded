@@ -1,10 +1,11 @@
 ﻿culture_elf = {
 	color = elf
-	
+
 	ethos = ethos_spiritual
 	heritage = heritage_elf
 	language = language_high_elven
 	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
 	traditions = {
 		tradition_the_old_ways
 		tradition_sacred_hunts
@@ -32,11 +33,12 @@
 # Álfar: https://en.wikipedia.org/wiki/Elf
 elf_culture_daelurin = {
 	color = elf_culture_daelurin
-	
+
 	ethos = ethos_bellicose
 	heritage = heritage_elf
 	language = language_high_elven
 	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
 	traditions = {
 		tradition_the_old_ways
 		tradition_tribal_ascension
@@ -65,11 +67,12 @@ elf_culture_daelurin = {
 # Romenic Elf
 elf_culture_serelion = {
 	color = elf_culture_serelion
-	
+
 	ethos = ethos_bellicose
 	heritage = heritage_elf
 	language = language_high_elven
 	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
 	traditions = {
 		tradition_the_old_ways
 		tradition_romaviri_strategy
@@ -97,11 +100,12 @@ elf_culture_serelion = {
 # Tuatha Dé Danann: https://en.wikipedia.org/wiki/Tuatha_D%C3%A9_Danann
 elf_culture_gwynthorn = {
 	color = elf_culture_gwynthorn
-	
+
 	ethos = ethos_egalitarian
 	heritage = heritage_elf
 	language = language_high_elven
 	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
 	traditions = {
 		tradition_the_old_ways
 		tradition_tuathan_resilience
@@ -127,11 +131,12 @@ elf_culture_gwynthorn = {
 # Astrion: Evoking "astral" or celestial realms, suggesting a culture attuned to cosmic energies and higher planes of existence.
 elf_culture_thundarael = {
 	color = elf_culture_thundarael
-	
+
 	ethos = ethos_spiritual
 	heritage = heritage_elf
 	language = language_high_elven
 	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
 	traditions = {
 		tradition_the_old_ways
 		tradition_astrion_elemental_mastery
@@ -157,11 +162,12 @@ elf_culture_thundarael = {
 
 elf_culture_valerith = {
 	color = elf_culture_valerith
-	
+
 	ethos = ethos_courtly
 	heritage = heritage_elf
 	language = language_high_elven
 	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
 	traditions = {
 		tradition_the_old_ways
 		tradition_beguiling_nature
@@ -187,11 +193,12 @@ elf_culture_valerith = {
 
 elf_culture_lormelis = {
 	color = elf_culture_lormelis
-	
+
 	ethos = ethos_courtly
 	heritage = heritage_elf
 	language = language_high_elven
 	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain
 	traditions = {
 		tradition_the_old_ways
 		tradition_atlareth_coastal_mastery

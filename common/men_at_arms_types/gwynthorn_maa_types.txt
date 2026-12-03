@@ -81,7 +81,11 @@ gwynthorn_axeguard = {
     high_maintenance_cost = { gold = elf_t4_high_maint_gold }
     provision_cost = @provisions_cost_infantry_expensive
 
-    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    ai_quality = {
+        value = culture_ai_weight_heavy_infantry
+        add = counter_synergy_ai_weight_heavy_infantry
+        add = elf_ai_tier_t4
+    }
     icon = gwynthorn_axeguard
 }
 
@@ -133,7 +137,11 @@ gwynthorn_horse_archers = {
     high_maintenance_cost = { gold = elf_t4_cav_high_maint_gold }
     provision_cost = @provisions_cost_cavalry_cheap
 
-    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    ai_quality = {
+        value = culture_ai_weight_archer_cavalry
+        add = counter_synergy_ai_weight_archer_cavalry
+        add = elf_ai_tier_t4
+    }
     icon = gwynthorn_horse_archers
 }
 
@@ -184,7 +192,11 @@ gwynthorn_noble_protectors = {
     high_maintenance_cost = { gold = elf_t4_high_maint_gold }
     provision_cost = @provisions_cost_infantry_cheap
 
-    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    ai_quality = {
+        value = culture_ai_weight_pikemen
+        add = counter_synergy_ai_weight_pikemen
+        add = elf_ai_tier_t4
+    }
     icon = gwynthorn_noble_protectors
 }
 

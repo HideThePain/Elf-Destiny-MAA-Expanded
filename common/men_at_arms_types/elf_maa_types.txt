@@ -96,7 +96,10 @@ fey_archers = {
     high_maintenance_cost = { gold = elf_bowmen_high_maint_cost }
     provision_cost = @provisions_cost_special_expensive
 
-    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    ai_quality = {
+        value = culture_ai_weight_archers
+        add = counter_synergy_ai_weight_archers
+    }
     icon = fey_archers
 }
 
@@ -144,7 +147,10 @@ elite_bow_knights = {
     high_maintenance_cost = { gold = elf_bowmen_high_maint_cost }
     provision_cost = @provisions_cost_special_expensive
 
-    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    ai_quality = {
+        value = culture_ai_weight_archers
+        add = counter_synergy_ai_weight_archers
+    }
     icon = elite_bow_knights
 }
 
@@ -301,7 +307,10 @@ elk_archers = {
     high_maintenance_cost = { gold = elf_horse_archers_high_maint_cost }
     provision_cost = @provisions_cost_cavalry_cheap
 
-    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    ai_quality = {
+        value = culture_ai_weight_archer_cavalry
+        add = counter_synergy_ai_weight_archer_cavalry
+    }
     icon = elk_archers
 }
 
@@ -348,7 +357,10 @@ warband_ravagers = {
     high_maintenance_cost = { prestige = warband_ravagers_high_maint_cost }
     provision_cost = @provisions_cost_infantry_cheap
 
-    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    ai_quality = {
+        value = culture_ai_weight_skirmishers
+        add = counter_synergy_ai_weight_skirmishers
+    }
     icon = warband_ravagers
 }
 
@@ -398,7 +410,10 @@ warband_vanguard = {
     high_maintenance_cost = { prestige = warband_vanguard_high_maint_cost }
     provision_cost = @provisions_cost_infantry_cheap
 
-    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    ai_quality = {
+        value = culture_ai_weight_pikemen
+        add = counter_synergy_ai_weight_pikemen
+    }
     icon = warband_vanguard
 }
 

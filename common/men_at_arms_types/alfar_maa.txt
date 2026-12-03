@@ -82,7 +82,11 @@ alfar_warriors_of_the_old_ways = {
     high_maintenance_cost = { gold = elf_t3_high_maint_gold }
     provision_cost = @provisions_cost_infantry_expensive
 
-    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    ai_quality = {
+        value = culture_ai_weight_heavy_infantry
+        add = counter_synergy_ai_weight_heavy_infantry
+        add = elf_ai_tier_t3
+    }
     icon = alfar_warriors_of_the_old_ways
 }
 
@@ -132,7 +136,11 @@ alfar_tribal_outriders = {
     high_maintenance_cost = { gold = elf_t3_cav_high_maint_gold }
     provision_cost = @provisions_cost_cavalry_cheap
 
-    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    ai_quality = {
+        value = culture_ai_weight_light_cavalry
+        add = counter_synergy_ai_weight_light_cavalry
+        add = elf_ai_tier_t3
+    }
     icon = alfar_tribal_outriders
 }
 
@@ -184,6 +192,10 @@ alfar_mountain_archers = {
     high_maintenance_cost = { gold = elf_t3_high_maint_gold }
     provision_cost = @provisions_cost_infantry_cheap
 
-    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    ai_quality = {
+        value = culture_ai_weight_archers
+        add = counter_synergy_ai_weight_archers
+        add = elf_ai_tier_t3
+    }
     icon = alfar_mountain_archers
 }

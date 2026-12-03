@@ -64,19 +64,63 @@
 @elf_t4_cav_high_maint_gold   = 3.0
 
 # =============================================================================
+# D3 AI TIER BONUSES
+# =============================================================================
+# Added so the AI actually prefers higher-tier elf MAA over vanilla ones.
+# Vanilla culture_ai_weight_<type> values are mostly 0, so a culture-unique
+# elf unit tagged only with culture_ai_weight_<type> + counter_synergy loses
+# every time to a flat-score spark unit (80). We layer a tier bonus on top:
+#
+#   ai_quality = {
+#       value = culture_ai_weight_<type>
+#       add = counter_synergy_ai_weight_<type>
+#       add = elf_ai_tier_t3   # or t4 / spark / drake
+#   }
+#
+# Tuning intent: at equal access, T4 Royal > T3 Culture > Spark > T2 Prof.
+# Spark stays trait-gated so matronates still build them, but the AI is
+# no longer locked into them when culture-unique T3 and T4 Royal are available.
+#
+# Magnitude note: CK3's base per-regiment combat score runs in the 15,000-
+# 100,000 range (stack * (damage*10 + toughness*10 + pursuit*3 + screen*1)),
+# so a tier bonus of 100 is a rounding error and cannot swing cost-efficiency
+# ties. Bonuses below are sized to be ~20-50% of a typical T1 unit's score
+# so they actually tip the AI's picker toward higher-tier units when
+# available. See D3/D9 commit messages for the math.
+@elf_ai_tier_t2       = 5000    # Elven Professionalism bonus
+@elf_ai_tier_t3       = 15000   # Culture-unique bonus
+@elf_ai_tier_t4       = 30000   # Royal Blood bonus (should win vs spark)
+@elf_ai_tier_spark    = 100     # D15 test: lowered from 10000 to isolate Elandra justiciar spawn source
+@elf_ai_tier_drake    = 50000   # Honored drakes
+
+# =============================================================================
 # Pre-C3.5 BASELINE SCRIPT VALUES
 # Shared across generic elf / warband / horse-archer units. Untouched by C3.5.
 # =============================================================================
 
 # Spark wielder (aeluran war magi/artillery, seelie archons, solar dancers, shining clerics).
 # Base cost is a flat gold number the MAA files reference via the
-# spark_wielder_* script_values at the bottom of this file. Stacks range
-# from 25-50 for the active T2/T4 spark units so these numbers give a
-# reasonable per-soldier cost comparable to vanilla specialist MAA.
+# spark_wielder_* script_values at the bottom of this file.
+#
+# IMPORTANT (D16): kept at 5 to match main-mod baseline. Matrons start
+# with ~100-150g and auto-recruit aeluran war_magi + artillery at this
+# cost, ending up with the main-mod 450/225 spread by day 1. Any higher
+# and non-High-Matriarch matrons end up with 0 aeluran units because
+# they cannot afford to auto-recruit.
+#
+# Justiciars have their own aeluran_justiciar_recruitment_cost further
+# down so they stay premium (150g) and don't flood day-1 armies.
 @spark_wielder_high_maint_mult = 3
-@spark_wielder_recruitment_cost = 150
-@spark_wielder_low_maint_cost = 0.6
+@spark_wielder_recruitment_cost = 5
+@spark_wielder_low_maint_cost = 0.4
 @spark_wielder_high_maint_cost = @[spark_wielder_low_maint_cost * spark_wielder_high_maint_mult]
+
+# D16: Aeluran Justiciars are a premium recruit — not part of the
+# main-mod cheap aeluran army spawn. Keep their recruit cost high so
+# matrons don't instantly spam them from starting gold.
+@aeluran_justiciar_recruitment_cost = 150
+@aeluran_justiciar_low_maint_cost   = 0.6
+@aeluran_justiciar_high_maint_cost  = @[aeluran_justiciar_low_maint_cost * spark_wielder_high_maint_mult]
 
 @elf_skirmisher_recruitment_cost = 55
 @elf_skirmisher_low_maint_cost = 0.25
@@ -134,12 +178,24 @@ elf_t4_high_maint_gold      = @[elf_t4_high_maint_gold]
 elf_t4_cav_low_maint_gold   = @[elf_t4_cav_low_maint_gold]
 elf_t4_cav_high_maint_gold  = @[elf_t4_cav_high_maint_gold]
 
+# D3 AI tier bonuses (exported so ai_quality `add = <name>` resolves)
+elf_ai_tier_t2    = @[elf_ai_tier_t2]
+elf_ai_tier_t3    = @[elf_ai_tier_t3]
+elf_ai_tier_t4    = @[elf_ai_tier_t4]
+elf_ai_tier_spark = @[elf_ai_tier_spark]
+elf_ai_tier_drake = @[elf_ai_tier_drake]
+
 # Pre-C3.5 baseline exports:
 # (The old `* 0.1` multiplier here was for a sub-regiment era when stacks=1;
 # stacks are now 25-50 so the scaling is removed.)
 spark_wielder_recruitment_cost = @[spark_wielder_recruitment_cost]
 spark_wielder_low_maint_cost = @[spark_wielder_low_maint_cost]
 spark_wielder_high_maint_cost = @[spark_wielder_high_maint_cost]
+
+# D16: Justiciar-specific exports (justiciars reference these instead of spark_wielder_*).
+aeluran_justiciar_recruitment_cost = @[aeluran_justiciar_recruitment_cost]
+aeluran_justiciar_low_maint_cost   = @[aeluran_justiciar_low_maint_cost]
+aeluran_justiciar_high_maint_cost  = @[aeluran_justiciar_high_maint_cost]
 
 elf_skirmisher_recruitment_cost = @[elf_skirmisher_recruitment_cost]
 elf_skirmisher_low_maint_cost = @[elf_skirmisher_low_maint_cost]

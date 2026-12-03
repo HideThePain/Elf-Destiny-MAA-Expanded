@@ -92,7 +92,11 @@ dark_elf_sworn = {
     high_maintenance_cost = { gold = elf_t3_high_maint_gold }
     provision_cost = @provisions_cost_infantry_expensive
 
-    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    ai_quality = {
+        value = culture_ai_weight_heavy_infantry
+        add = counter_synergy_ai_weight_heavy_infantry
+        add = elf_ai_tier_t3
+    }
     icon = dark_elf_sworn
 }
 
@@ -144,7 +148,11 @@ dark_elf_shadow_archers = {
     high_maintenance_cost = { gold = elf_t3_high_maint_gold }
     provision_cost = @provisions_cost_infantry_cheap
 
-    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    ai_quality = {
+        value = culture_ai_weight_archers
+        add = counter_synergy_ai_weight_archers
+        add = elf_ai_tier_t3
+    }
     icon = dark_elf_shadow_archers
 }
 
@@ -196,6 +204,10 @@ dark_elf_nightriders = {
     high_maintenance_cost = { gold = elf_heavy_cavalry_high_maint_cost }
     provision_cost = @provisions_cost_cavalry_expensive
 
-    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    ai_quality = {
+        value = culture_ai_weight_heavy_cavalry
+        add = counter_synergy_ai_weight_heavy_cavalry
+        add = elf_ai_tier_t3
+    }
     icon = dark_elf_nightriders
 }

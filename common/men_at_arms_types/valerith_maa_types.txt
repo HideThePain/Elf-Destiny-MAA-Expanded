@@ -81,7 +81,11 @@ valerith_rangers = {
     high_maintenance_cost = { gold = elf_t4_high_maint_gold }
     provision_cost = @provisions_cost_special_expensive
 
-    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    ai_quality = {
+        value = culture_ai_weight_archers
+        add = counter_synergy_ai_weight_archers
+        add = elf_ai_tier_t4
+    }
     icon = valerith_rangers
 }
 
@@ -129,7 +133,9 @@ valerith_shining_clerics = {
     high_maintenance_cost = { piety = spark_wielder_high_maint_cost }
     provision_cost = @provisions_cost_infantry_cheap
 
-    ai_quality = { value = @cultural_spark_religion_maa_extra_ai_score }
+    ai_quality = {
+        value = elf_ai_tier_t4
+    }
     icon = valerith_shining_clerics
 }
 
@@ -177,7 +183,11 @@ valerith_gendarmes = {
     high_maintenance_cost = { gold = elf_t4_cav_high_maint_gold }
     provision_cost = @provisions_cost_cavalry_bankrupting
 
-    ai_quality = { value = @cultural_spark_maa_extra_ai_score }
+    ai_quality = {
+        value = culture_ai_weight_heavy_cavalry
+        add = counter_synergy_ai_weight_heavy_cavalry
+        add = elf_ai_tier_t4
+    }
     icon = valerith_gendarmes
 }
 

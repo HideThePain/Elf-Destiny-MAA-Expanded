@@ -61,6 +61,8 @@ torch_bearers = {
         government_has_flag = government_is_nomadic
         NOT = {
             OR = {
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -113,6 +115,8 @@ kheshig = {
         dynasty ?= { has_dynasty_perk = mpo_nomad_legacy_4 }
         NOT = {
             OR = {
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -170,6 +174,8 @@ steppe_raiders = {
         mpo_can_recruit_nomad_maa_trigger = yes
         NOT = {
             OR = {
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -229,6 +235,8 @@ heavy_horse_archers = {
         }
         NOT = {
             OR = {
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -286,6 +294,8 @@ nomad_lancers = {
         NOT = {
             OR = {
                 culture = { has_cultural_parameter = strength_in_numbers_heavy_maa_ban }
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -347,6 +357,8 @@ mangudai = {
         valid_for_maa_trigger = { PARAMETER = unlock_maa_mangudai }
         NOT = {
             OR = {
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -394,6 +406,8 @@ cataphract_archers = {
         NOT = {
             OR = {
                 culture = { has_cultural_parameter = strength_in_numbers_heavy_maa_ban }
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -462,6 +476,8 @@ maturkan_warriors = {
         valid_for_maa_trigger = { PARAMETER = unlock_maa_maturkan_warriors }
         NOT = {
             OR = {
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }

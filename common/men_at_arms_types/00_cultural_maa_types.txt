@@ -45,6 +45,8 @@ huscarl = {
         NOT = {
             OR = {
                 culture = { has_cultural_parameter = strength_in_numbers_heavy_maa_ban }
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -127,6 +129,8 @@ longbowmen = {
         valid_for_maa_trigger = { PARAMETER = unlock_maa_longbowmen }
         NOT = {
             OR = {
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -240,6 +244,8 @@ chasseur = {
         valid_for_maa_trigger = { PARAMETER = unlock_maa_chasseur }
         NOT = {
             OR = {
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -382,6 +388,8 @@ monaspa = {
         NOT = {
             OR = {
                 culture = { has_cultural_parameter = strength_in_numbers_heavy_maa_ban }
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -434,6 +442,8 @@ cataphract = {
         NOT = {
             OR = {
                 culture = { has_cultural_parameter = strength_in_numbers_heavy_maa_ban }
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -547,6 +557,8 @@ metsanvartija = {
         valid_for_maa_trigger = { PARAMETER = unlock_maa_metsanvartija }
         NOT = {
             OR = {
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -603,6 +615,8 @@ horse_archers = {
         }
         NOT = {
             OR = {
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -645,6 +659,8 @@ ayyar = {
         NOT = {
             OR = {
                 culture = { has_cultural_parameter = strength_in_numbers_heavy_maa_ban }
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -685,6 +701,8 @@ mubarizun = {
         NOT = {
             OR = {
                 culture = { has_cultural_parameter = strength_in_numbers_heavy_maa_ban }
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -737,6 +755,8 @@ mulaththamun = { #Murabit Cavalry
         valid_for_maa_trigger = { PARAMETER = unlock_maa_mulaththamun }
         NOT = {
             OR = {
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -781,6 +801,8 @@ archers_of_the_nile = { #Nile Archers
         valid_for_maa_trigger = { PARAMETER = unlock_maa_archers_of_the_nile }
         NOT = {
             OR = {
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -850,6 +872,8 @@ druzhina = {
         NOT = {
             OR = {
                 culture = { has_cultural_parameter = strength_in_numbers_heavy_maa_ban }
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -900,6 +924,8 @@ hussar = {
         valid_for_maa_trigger = { PARAMETER = unlock_maa_hussar }
         NOT = {
             OR = {
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -943,6 +969,8 @@ horn_warrior = {
         valid_for_maa_trigger = { PARAMETER = unlock_maa_horn_warrior }
         NOT = {
             OR = {
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -986,6 +1014,8 @@ bush_hunter = {
         valid_for_maa_trigger = { PARAMETER = unlock_maa_bush_hunter }
         NOT = {
             OR = {
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -1023,6 +1053,8 @@ shomer = {
         valid_for_maa_trigger = { PARAMETER = unlock_maa_shomer }
         NOT = {
             OR = {
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -1076,6 +1108,8 @@ garudas = {
         NOT = {
             OR = {
                 culture = { has_cultural_parameter = strength_in_numbers_heavy_maa_ban }
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -1116,6 +1150,8 @@ khandayat = {
         NOT = {
             OR = {
                 culture = { has_cultural_parameter = strength_in_numbers_heavy_maa_ban }
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -1166,6 +1202,8 @@ mountaineer = {
         NOT = {
             OR = {
                 culture = { has_cultural_parameter = strength_in_numbers_heavy_maa_ban }
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -1249,6 +1287,8 @@ guinea_warrior = { #AKA Guinean uplander
         valid_for_maa_trigger = { PARAMETER = unlock_maa_guinea_warrior }
         NOT = {
             OR = {
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -1326,6 +1366,8 @@ abudrar = { #AKA Jabali - Berber mountaineer
         NOT = {
             OR = {
                 culture = { has_cultural_parameter = strength_in_numbers_heavy_maa_ban }
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -1373,6 +1415,8 @@ zbrojnosh = {
         NOT = {
             OR = {
                 culture = { has_cultural_parameter = strength_in_numbers_heavy_maa_ban }
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
@@ -1417,6 +1461,8 @@ palace_guards = {
         NOT = {
             OR = {
                 culture = { has_cultural_parameter = strength_in_numbers_heavy_maa_ban }
+                culture = { has_cultural_pillar = heritage_elf }
+                culture = { has_cultural_tradition = tradition_the_old_ways_dark }
                 culture = { has_cultural_parameter = unlock_maa_alfar_innovation }
                 culture = { has_cultural_parameter = unlock_maa_astrion_innovation }
                 culture = { has_cultural_parameter = unlock_maa_deepwood_elven_innovation }
